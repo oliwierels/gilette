@@ -73,7 +73,7 @@ async function init() {
 }
 // Przełączenie zestawu zatrzymuje dźwięk i ładuje komendy oraz nagrania drugiej osoby.
 function choose(name) {
-  set = name; audio.pause(); playingId = null; nextId = 1;
+  set = name; audio.pause(); playingId = null; nextId = null;
   for (const k in blobs) URL.revokeObjectURL(blobs[k]);
   blobs = {}; cues = []; setStatus('Ładuję…'); render();
   try { localStorage.setItem('set', name); } catch (e) {}
@@ -91,7 +91,7 @@ async function load() {
   const seq = ++loadSeq, mySet = set, got = {};
   const list = await (await fetch(`/api/${mySet}/cues`)).json();
   if (seq !== loadSeq) return;
-  cues = list; if (!cues.some(c => c.id === nextId)) nextId = cues.length ? cues[0].id : null;
+  cues = list; if (!cues.some(c => c.id === nextId)) { const f = main()[0] || cues[0]; nextId = f ? f.id : null; }
   render();
   // Pobieramy wszystkie nagrania do pamięci, żeby grały także przy zerwanym internecie.
   let done = 0; const have = cues.filter(c => c.hasAudio);
