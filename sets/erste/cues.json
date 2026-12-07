@@ -45,6 +45,42 @@
   "text": "Cześć! Witam najmłodszych gości! Jestem Erstuś. Kto przybije piątkę z robotem?"
  },
  {
+  "id": 26,
+  "group": "1b. Ulotki (robot ma je na brzuchu)",
+  "title": "Mam dla państwa ulotki",
+  "desc": "Główna zachęta do wzięcia ulotki.",
+  "action": "Robot staje przodem do gości",
+  "slide": "—",
+  "text": "Mam dla państwa ulotki! Są tutaj, na moim brzuchu. Proszę śmiało podejść i wziąć jedną, są specjalnie dla państwa."
+ },
+ {
+  "id": 27,
+  "group": "1b. Ulotki (robot ma je na brzuchu)",
+  "title": "Proszę się nie krępować",
+  "desc": "Żartobliwa zachęta, gdy goście się wahają.",
+  "action": "Robot staje przodem do gości",
+  "slide": "—",
+  "text": "Proszę się nie krępować i brać ulotki prosto z mojego brzucha! Nie mam łaskotek, więc można śmiało."
+ },
+ {
+  "id": 28,
+  "group": "1b. Ulotki (robot ma je na brzuchu)",
+  "title": "Ulotka dla pana, ulotka dla pani",
+  "desc": "Krótka zachęta dla przechodzących.",
+  "action": "Robot staje przodem do gości",
+  "slide": "—",
+  "text": "Ulotka dla pana, ulotka dla pani! Proszę brać śmiało, a o szczegóły zapytać naszych doradców."
+ },
+ {
+  "id": 29,
+  "group": "1b. Ulotki (robot ma je na brzuchu)",
+  "title": "Dziękuję za wzięcie ulotki",
+  "desc": "Gdy ktoś weźmie ulotkę.",
+  "action": "Robot kiwa",
+  "slide": "—",
+  "text": "Dziękuję, że wzięli państwo ulotkę! Miłej lektury, a gdyby coś było niejasne, nasi doradcy wszystko wyjaśnią."
+ },
+ {
   "id": 6,
   "group": "2. Rozmowa i żarty",
   "title": "Jak mija dzień?",
