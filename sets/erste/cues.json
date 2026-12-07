@@ -15,7 +15,7 @@
   "desc": "Szybkie powitanie kolejnych osób.",
   "action": "Robot macha ręką",
   "slide": "—",
-  "text": "Dzień dobry, zapraszam do środka! Bardzo miło, że państwo dziś do nas zajrzeli."
+  "text": "Dzień dobry, zapraszam do środka! Bardzo się cieszę z tych odwiedzin."
  },
  {
   "id": 3,
@@ -47,11 +47,11 @@
  {
   "id": 26,
   "group": "1b. Ulotki (robot ma je na brzuchu)",
-  "title": "Mam dla państwa ulotki",
+  "title": "Mam tutaj ulotki",
   "desc": "Główna zachęta do wzięcia ulotki.",
   "action": "Robot staje przodem do gości",
   "slide": "—",
-  "text": "Mam dla państwa ulotki! Są tutaj, na moim brzuchu. Proszę śmiało podejść i wziąć jedną, są specjalnie dla państwa."
+  "text": "Mam tutaj ulotki! Są na moim brzuchu. Proszę śmiało podejść i wziąć jedną, są właśnie po to."
  },
  {
   "id": 27,
@@ -65,11 +65,11 @@
  {
   "id": 28,
   "group": "1b. Ulotki (robot ma je na brzuchu)",
-  "title": "Ulotka dla pana, ulotka dla pani",
+  "title": "Ulotki, świeże ulotki",
   "desc": "Krótka zachęta dla przechodzących.",
   "action": "Robot staje przodem do gości",
   "slide": "—",
-  "text": "Ulotka dla pana, ulotka dla pani! Proszę brać śmiało, a o szczegóły zapytać naszych doradców."
+  "text": "Ulotki, świeże ulotki! Proszę brać śmiało, a o szczegóły zapytać naszych doradców."
  },
  {
   "id": 29,
@@ -78,7 +78,7 @@
   "desc": "Gdy ktoś weźmie ulotkę.",
   "action": "Robot kiwa",
   "slide": "—",
-  "text": "Dziękuję, że wzięli państwo ulotkę! Miłej lektury, a gdyby coś było niejasne, nasi doradcy wszystko wyjaśnią."
+  "text": "Dziękuję za wzięcie ulotki! Miłej lektury, a gdyby coś było niejasne, nasi doradcy wszystko wyjaśnią."
  },
  {
   "id": 6,
@@ -87,7 +87,7 @@
   "desc": "Zagajenie rozmowy.",
   "action": "—",
   "slide": "—",
-  "text": "Jak mija państwu dzień? Bo mój mija świetnie, od rana poznaję samych sympatycznych ludzi!"
+  "text": "Jak mija dzień? Bo mój mija świetnie, od rana poznaję samych sympatycznych ludzi!"
  },
  {
   "id": 7,
@@ -96,7 +96,7 @@
   "desc": "Odsyła z pytaniami do pracowników.",
   "action": "Robot wskazuje ręką w stronę doradców",
   "slide": "—",
-  "text": "Jeśli mają państwo pytania o konto, kartę albo aplikację, nasi doradcy chętnie pomogą. Ja znam się głównie na uśmiechach."
+  "text": "W razie pytań o konto, kartę albo aplikację nasi doradcy chętnie pomogą. Ja znam się głównie na uśmiechach."
  },
  {
   "id": 8,
@@ -132,16 +132,16 @@
   "desc": "Miłe słowo dla odwiedzających.",
   "action": "—",
   "slide": "—",
-  "text": "Muszę państwu powiedzieć, że moje czujniki wykrywają dziś wyjątkowo sympatycznych gości. Aż mi się procesor uśmiecha!"
+  "text": "Muszę powiedzieć, że moje czujniki wykrywają dziś wyjątkowo sympatycznych gości. Aż mi się procesor uśmiecha!"
  },
  {
   "id": 12,
   "group": "2. Rozmowa i żarty",
-  "title": "Pierwszy raz robot w banku?",
+  "title": "Robot w banku?",
   "desc": "Pytanie do gości.",
   "action": "—",
   "slide": "—",
-  "text": "Pierwszy raz widzą państwo robota w banku? Ja też jestem tu pierwszy raz i bardzo mi się podoba!"
+  "text": "Robot w banku, tego jeszcze nie było, prawda? Ja też jestem tu pierwszy raz i bardzo mi się podoba!"
  },
  {
   "id": 13,
@@ -168,7 +168,7 @@
   "desc": "Przed tańcem robota.",
   "action": "Zaraz po kwestii: taniec",
   "slide": "—",
-  "text": "Uwaga, uwaga! Proszę zrobić mi troszkę miejsca, bo teraz dla państwa zatańczę!"
+  "text": "Uwaga, uwaga! Proszę zrobić mi troszkę miejsca, bo teraz będę tańczył!"
  },
  {
   "id": 16,
@@ -240,7 +240,7 @@
   "desc": "Przed zejściem na ładowanie.",
   "action": "Robot macha ręką",
   "slide": "—",
-  "text": "Proszę państwa, idę na krótką przerwę, muszę podładować baterię. Zaraz do państwa wracam!"
+  "text": "Uwaga, idę na krótką przerwę, muszę podładować baterię. Zaraz wracam!"
  },
  {
   "id": 24,
@@ -249,7 +249,7 @@
   "desc": "Do osób wychodzących.",
   "action": "Robot macha ręką",
   "slide": "—",
-  "text": "Dziękuję za odwiedziny! Życzę państwu miłego dnia i zapraszam do nas ponownie."
+  "text": "Dziękuję za odwiedziny! Życzę miłego dnia i zapraszam do nas ponownie."
  },
  {
   "id": 25,
@@ -258,6 +258,6 @@
   "desc": "Zakończenie dnia otwartego.",
   "action": "Robot macha ręką, ukłon",
   "slide": "—",
-  "text": "Dziękuję wszystkim za wspaniały dzień w Końskich! Było mi bardzo miło państwa poznać. Do zobaczenia, żegna się z państwem Erstuś!"
+  "text": "Dziękuję wszystkim za wspaniały dzień w Końskich! Było mi bardzo miło wszystkich poznać. Do zobaczenia, żegna się Erstuś!"
  }
 ]
