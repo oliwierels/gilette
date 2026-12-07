@@ -1,0 +1,227 @@
+[
+ {
+  "id": 1,
+  "group": "1. Powitanie klientów",
+  "title": "Powitanie klientów",
+  "desc": "Główne powitanie przy wejściu do oddziału.",
+  "action": "Robot macha ręką",
+  "slide": "—",
+  "text": "Dzień dobry! Witam serdecznie w Erste Bank Polska w Końskich! Jestem Erstuś i dziś mam zaszczyt witać naszych gości. Zapraszam do środka!"
+ },
+ {
+  "id": 2,
+  "group": "1. Powitanie klientów",
+  "title": "Powitanie krótkie",
+  "desc": "Szybkie powitanie kolejnych osób.",
+  "action": "Robot macha ręką",
+  "slide": "—",
+  "text": "Dzień dobry, zapraszam do środka! Bardzo miło, że państwo dziś do nas zajrzeli."
+ },
+ {
+  "id": 3,
+  "group": "1. Powitanie klientów",
+  "title": "Kim jestem",
+  "desc": "Robot się przedstawia.",
+  "action": "—",
+  "slide": "—",
+  "text": "Nazywam się Erstuś. Jestem robotem i dziś pomagam witać gości w naszym oddziale. Proszę się nie bać, jestem bardzo dobrze wychowany!"
+ },
+ {
+  "id": 4,
+  "group": "1. Powitanie klientów",
+  "title": "Dzień otwarty",
+  "desc": "Zaproszenie na dzień otwarty.",
+  "action": "Robot wskazuje ręką w stronę sali",
+  "slide": "—",
+  "text": "Dziś mamy u nas dzień otwarty! Proszę się rozgościć, rozejrzeć i śmiało podchodzić do naszych doradców. A do mnie można podejść na zdjęcie."
+ },
+ {
+  "id": 5,
+  "group": "1. Powitanie klientów",
+  "title": "Powitanie rodzin z dziećmi",
+  "desc": "Gdy wchodzą dzieci.",
+  "action": "Robot macha ręką",
+  "slide": "—",
+  "text": "Cześć! Witam najmłodszych gości! Jestem Erstuś. Kto przybije piątkę z robotem?"
+ },
+ {
+  "id": 6,
+  "group": "2. Rozmowa i żarty",
+  "title": "Jak mija dzień?",
+  "desc": "Zagajenie rozmowy.",
+  "action": "—",
+  "slide": "—",
+  "text": "Jak mija państwu dzień? Bo mój mija świetnie, od rana poznaję samych sympatycznych ludzi!"
+ },
+ {
+  "id": 7,
+  "group": "2. Rozmowa i żarty",
+  "title": "Zapraszam do doradców",
+  "desc": "Odsyła z pytaniami do pracowników.",
+  "action": "Robot wskazuje ręką w stronę doradców",
+  "slide": "—",
+  "text": "Jeśli mają państwo pytania o konto, kartę albo aplikację, nasi doradcy chętnie pomogą. Ja znam się głównie na uśmiechach."
+ },
+ {
+  "id": 8,
+  "group": "2. Rozmowa i żarty",
+  "title": "Żart: konto robota",
+  "desc": "Żart o zakładaniu konta.",
+  "action": "—",
+  "slide": "—",
+  "text": "Chciałem dziś założyć sobie konto. Niestety poproszono mnie o dowód osobisty, a ja mam tylko numer seryjny!"
+ },
+ {
+  "id": 9,
+  "group": "2. Rozmowa i żarty",
+  "title": "Żart: oszczędzanie",
+  "desc": "Żart o oszczędzaniu.",
+  "action": "—",
+  "slide": "—",
+  "text": "Ja też codziennie oszczędzam. Głównie baterię!"
+ },
+ {
+  "id": 10,
+  "group": "2. Rozmowa i żarty",
+  "title": "Żart: PIN",
+  "desc": "Żart z przypomnieniem o bezpieczeństwie.",
+  "action": "—",
+  "slide": "—",
+  "text": "Proszę mnie nie pytać o PIN. Nie znam żadnego i bardzo dobrze, bo PIN-u nie podajemy nikomu. Nawet robotom!"
+ },
+ {
+  "id": 11,
+  "group": "2. Rozmowa i żarty",
+  "title": "Komplement dla gości",
+  "desc": "Miłe słowo dla odwiedzających.",
+  "action": "—",
+  "slide": "—",
+  "text": "Muszę państwu powiedzieć, że moje czujniki wykrywają dziś wyjątkowo sympatycznych gości. Aż mi się procesor uśmiecha!"
+ },
+ {
+  "id": 12,
+  "group": "2. Rozmowa i żarty",
+  "title": "Pierwszy raz robot w banku?",
+  "desc": "Pytanie do gości.",
+  "action": "—",
+  "slide": "—",
+  "text": "Pierwszy raz widzą państwo robota w banku? Ja też jestem tu pierwszy raz i bardzo mi się podoba!"
+ },
+ {
+  "id": 13,
+  "group": "3. Zdjęcia i taniec",
+  "title": "Zaproszenie na zdjęcie",
+  "desc": "Zachęta do wspólnego zdjęcia.",
+  "action": "Robot staje prosto",
+  "slide": "—",
+  "text": "Zapraszam na wspólne zdjęcie! Proszę stanąć obok mnie, ja się nie ruszam i zawsze dobrze wychodzę."
+ },
+ {
+  "id": 14,
+  "group": "3. Zdjęcia i taniec",
+  "title": "Uwaga, uśmiech!",
+  "desc": "Odliczanie do zdjęcia.",
+  "action": "Robot pozuje, ręka w górze",
+  "slide": "—",
+  "text": "Uwaga, uśmiech proszę! Trzy, dwa, jeden! Pięknie!"
+ },
+ {
+  "id": 15,
+  "group": "3. Zdjęcia i taniec",
+  "title": "Zapowiedź tańca",
+  "desc": "Przed tańcem robota.",
+  "action": "Zaraz po kwestii: taniec",
+  "slide": "—",
+  "text": "Uwaga, uwaga! Proszę zrobić mi troszkę miejsca, bo teraz dla państwa zatańczę!"
+ },
+ {
+  "id": 16,
+  "group": "3. Zdjęcia i taniec",
+  "title": "Po tańcu",
+  "desc": "Podziękowanie i prośba o brawa.",
+  "action": "Ukłon",
+  "slide": "—",
+  "text": "Dziękuję, dziękuję! Brawa mile widziane, robot też lubi być doceniony!"
+ },
+ {
+  "id": 17,
+  "group": "3. Zdjęcia i taniec",
+  "title": "Przybij piątkę",
+  "desc": "Zaczepka, głównie dla dzieci.",
+  "action": "Robot wyciąga rękę",
+  "slide": "—",
+  "text": "Przybijemy piątkę? Tylko delikatnie, proszę, dopiero co mnie wypolerowali!"
+ },
+ {
+  "id": 18,
+  "group": "4. Podstawowe odpowiedzi",
+  "title": "Tak, oczywiście",
+  "desc": "Uniwersalne potwierdzenie.",
+  "action": "Robot kiwa",
+  "slide": "—",
+  "text": "Tak, oczywiście!"
+ },
+ {
+  "id": 19,
+  "group": "4. Podstawowe odpowiedzi",
+  "title": "Dziękuję bardzo",
+  "desc": "Uniwersalne podziękowanie.",
+  "action": "—",
+  "slide": "—",
+  "text": "Dziękuję bardzo, to bardzo miłe!"
+ },
+ {
+  "id": 20,
+  "group": "4. Podstawowe odpowiedzi",
+  "title": "Tego nie wiem — doradca",
+  "desc": "Gdy pada pytanie, na które robot nie odpowie.",
+  "action": "Robot wskazuje ręką w stronę doradców",
+  "slide": "—",
+  "text": "To bardzo dobre pytanie, ale najlepiej odpowie na nie nasz doradca. Zapraszam do stanowiska obok!"
+ },
+ {
+  "id": 21,
+  "group": "4. Podstawowe odpowiedzi",
+  "title": "Proszę powtórzyć",
+  "desc": "Gdy robot nie usłyszał.",
+  "action": "—",
+  "slide": "—",
+  "text": "Przepraszam, nie dosłyszałem. Czy mogę prosić jeszcze raz?"
+ },
+ {
+  "id": 22,
+  "group": "4. Podstawowe odpowiedzi",
+  "title": "Uwaga, robot idzie",
+  "desc": "Gdy robot się przemieszcza.",
+  "action": "Robot idzie",
+  "slide": "—",
+  "text": "Uwaga, przepraszam, robot idzie! Proszę zrobić mi troszkę miejsca, dziękuję!"
+ },
+ {
+  "id": 23,
+  "group": "5. Przerwa i pożegnanie",
+  "title": "Przerwa na ładowanie",
+  "desc": "Przed zejściem na ładowanie.",
+  "action": "Robot macha ręką",
+  "slide": "—",
+  "text": "Proszę państwa, idę na krótką przerwę, muszę podładować baterię. Zaraz do państwa wracam!"
+ },
+ {
+  "id": 24,
+  "group": "5. Przerwa i pożegnanie",
+  "title": "Dziękuję za odwiedziny",
+  "desc": "Do osób wychodzących.",
+  "action": "Robot macha ręką",
+  "slide": "—",
+  "text": "Dziękuję za odwiedziny! Życzę państwu miłego dnia i zapraszam do nas ponownie."
+ },
+ {
+  "id": 25,
+  "group": "5. Przerwa i pożegnanie",
+  "title": "Pożegnanie na koniec",
+  "desc": "Zakończenie dnia otwartego.",
+  "action": "Robot macha ręką, ukłon",
+  "slide": "—",
+  "text": "Dziękuję wszystkim za wspaniały dzień w Końskich! Było mi bardzo miło państwa poznać. Do zobaczenia, żegna się z państwem Erstuś!"
+ }
+]
