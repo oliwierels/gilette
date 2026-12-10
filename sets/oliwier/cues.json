@@ -20,11 +20,11 @@
  {
   "id": 3,
   "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
-  "title": "Otwarcie Wigilii",
-  "desc": "Oficjalne otwarcie Christmas Party.",
-  "action": "Robot unosi ręce",
+  "title": "Miłe słowo do sali",
+  "desc": "Robot nie otwiera wydarzenia — mówi coś miłego i życzy dobrego wieczoru.",
+  "action": "Robot rozgląda się po sali",
   "slide": "—",
-  "text": "Ladies and gentlemen, welcome to the ECS Cable Protection Christmas Party! Szanowni Państwo, witam serdecznie na tegorocznej Wigilii ECS Cable Protection. To wieczór dla was wszystkich, od produkcji aż po zarząd, więc dziś odkładamy obowiązki na bok i po prostu świętujemy. Tonight is all about you, the people of ECS. I officially declare this Christmas Party open!"
+  "text": "Szanowni Państwo, bardzo miło patrzeć na tak piękną salę i tylu uśmiechniętych ludzi. To wieczór dla was wszystkich, od produkcji aż po zarząd, więc dziś odkładamy obowiązki na bok i po prostu świętujemy. Tonight is all about you, the people of ECS. Życzę wam wspaniałego wieczoru! Have a wonderful evening, everyone!"
  },
  {
   "id": 4,
@@ -120,10 +120,10 @@
   "id": 14,
   "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
   "manual": true,
-  "title": "Otwarcie Wigilii",
+  "title": "Miłe słowo do sali",
   "desc": "Krótsza wersja tej samej kwestii.",
   "slide": "—",
-  "text": "Ladies and gentlemen, it is my great honour to officially open the ECS Cable Protection Christmas Party! Szanowni Państwo, oficjalnie otwieram Wigilię ECS Cable Protection! Let the celebration begin!"
+  "text": "Szanowni Państwo, pięknie dziś wyglądacie! It's wonderful to see so many smiling faces tonight. Życzę wam wspaniałego wieczoru!"
  },
  {
   "id": 15,
