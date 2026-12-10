@@ -1,218 +1,218 @@
 [
- {
-  "id": 1,
-  "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
-  "title": "Powitanie sali",
-  "desc": "Pierwsze wejście robota, powitanie po polsku i angielsku.",
-  "action": "Robot wchodzi i macha",
-  "slide": "—",
-  "text": "Dobry wieczór, ECS Cable Protection! Good evening, everyone! Nazywam się Kabluś i jestem humanoidalnym robotem. Imię dostałem od waszego zespołu, bo w końcu zajmujecie się ochroną kabli, więc lepszego nie mogłem sobie wymarzyć. Bardzo się cieszę, że mogę spędzić ten wieczór razem z wami. I'm very happy to be here tonight with all of you."
- },
- {
-  "id": 2,
-  "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
-  "title": "Odpowiedź Conrado (EN)",
-  "desc": "Po tym, jak Conrado przedstawi robota.",
-  "action": "Robot zwraca się do Conrado",
-  "slide": "—",
-  "text": "Thank you, Conrado, it's a pleasure to be here! My name is Kabluś, and I'm a humanoid robot. The ECS team gave me this name, because protecting cables is what this company does best. Tonight I'm here to celebrate with everyone, to talk, to dance and to take a lot of photos. So, Conrado, I hope you don't mind sharing the stage with a robot."
- },
- {
-  "id": 3,
-  "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
-  "title": "Miłe słowo do sali",
-  "desc": "Robot nie otwiera wydarzenia — mówi coś miłego i życzy dobrego wieczoru.",
-  "action": "Robot rozgląda się po sali",
-  "slide": "—",
-  "text": "Szanowni Państwo, bardzo miło patrzeć na tak piękną salę i tylu uśmiechniętych ludzi. To wieczór dla was wszystkich, od produkcji aż po zarząd, więc dziś odkładamy obowiązki na bok i po prostu świętujemy. Tonight is all about you, the people of ECS. Życzę wam wspaniałego wieczoru! Have a wonderful evening, everyone!"
- },
- {
-  "id": 4,
-  "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
-  "title": "O firmie i ludziach",
-  "desc": "Fakty o ECS i podziękowanie dla załogi, na koniec brawa.",
-  "action": "—",
-  "slide": "—",
-  "text": "Przygotowując się do dzisiejszego wieczoru, sporo się o was dowiedziałem. ECS Cable Protection jest na rynku od ponad dwudziestu lat i produkuje między innymi węże termokurczliwe, osłony spiralne i plecione oraz produkty do oznaczania kabli i przewodów. Ale najbardziej zaimponowało mi coś innego: wielu z was pracuje tu od kilkunastu lat. To pokazuje, że tę firmę tworzą przede wszystkim ludzie, i to właśnie wam należą się dziś brawa."
- },
- {
-  "id": 5,
-  "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
-  "title": "Żart: pierwsza Wigilia (EN + PL)",
-  "desc": "Żart do Conrado o kablach.",
-  "action": "Robot zwraca się do Conrado",
-  "slide": "—",
-  "text": "Conrado, I have to tell you something. This is my first Christmas Party ever, and I'm a little bit nervous. But everyone in this room knows exactly how to protect cables, and I'm full of cables, so I think I'm in the safest place in Poland tonight. A teraz po polsku: czuję się tu naprawdę bezpiecznie i bardzo dobrze."
- },
- {
-  "id": 6,
-  "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
-  "title": "Podziękowania: p. Ziętara i p. Piernik",
-  "desc": "Podziękowania dla dwóch osób z imienia i nazwiska.",
-  "action": "Ukłon",
-  "slide": "—",
-  "text": "Chciałbym bardzo serdecznie podziękować dwóm osobom. Pani Katarzynie Ziętarze, dzięki której w ogóle się tu znalazłem, i pani Katarzynie Piernik, która razem z zespołem wymyśliła moje imię. Kabluś to dla mnie naprawdę wyjątkowe imię i noszę je dziś z wielką dumą. Bardzo dziękuję!"
- },
- {
-  "id": 7,
-  "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
-  "title": "Do zarządu (EN)",
-  "desc": "Słowa do zarządu ECS.",
-  "action": "—",
-  "slide": "—",
-  "text": "I would also like to say a few words to the management board of ECS Cable Protection. Thank you for a great year and for building a company where so many people have worked together for so long. Thank you also for inviting a robot to your Christmas table, it's a real honour for me. Merry Christmas to you and your families!"
- },
- {
-  "id": 8,
-  "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
-  "title": "Życzenia świąteczne",
-  "desc": "Życzenia po polsku i angielsku.",
-  "action": "—",
-  "slide": "—",
-  "text": "Kochani, z okazji zbliżających się świąt życzę wam zdrowia, spokoju i czasu spędzonego z najbliższymi. Niech nowy rok przyniesie wam dużo radości, w domu i w pracy. To the whole ECS team, Merry Christmas and a Happy New Year! Wesołych Świąt!"
- },
- {
-  "id": 9,
-  "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
-  "title": "Toast",
-  "desc": "Prośba o uniesienie kieliszków, toast.",
-  "action": "Robot unosi rękę",
-  "slide": "—",
-  "text": "Proszę wszystkich o uniesienie kieliszków albo szklanek. Wznoszę toast za zespół ECS Cable Protection, za wszystkich, którzy od ponad dwudziestu lat tworzą tę firmę, i za kolejne wspólne lata. Let's raise a toast to the ECS team! Na zdrowie! Cheers!"
- },
- {
-  "id": 10,
-  "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
-  "title": "Zapowiedź tańca",
-  "desc": "Prosi o muzykę i zaprasza do tańca.",
-  "action": "Zaraz po kwestii: taniec",
-  "slide": "—",
-  "text": "Conrado, I think it's time for something special. I have a few dance moves ready for tonight, and I'd love to show them to everyone. Proszę o muzykę! A wszystkich odważnych zapraszam, żeby zatańczyli razem ze mną."
- },
- {
-  "id": 11,
-  "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
-  "title": "Zakończenie i zdjęcia",
-  "desc": "Koniec części na scenie, zaproszenie do zdjęć.",
-  "action": "Robot macha i schodzi ze sceny",
-  "slide": "—",
-  "text": "Thank you, Conrado, and thank you, everyone! Na tym kończę swoją część na scenie, ale nigdzie nie znikam. Przez cały wieczór będę wśród was, więc zapraszam do rozmów i wspólnych zdjęć. Come and say hello, I'll be happy to take a photo with every one of you!"
- },
- {
-  "id": 12,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "Powitanie sali",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "Dobry wieczór, ECS Cable Protection! Good evening, everyone! Jestem Kabluś, humanoidalny robot, a imię nadał mi wasz zespół, bo Cable Protection to przecież ochrona kabli."
- },
- {
-  "id": 13,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "Odpowiedź Conrado (EN)",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "Thank you, Conrado! My name is Kabluś, and yes, the ECS team named me after cables. Tonight I'm fully charged, perfectly protected and very happy to be your co-host."
- },
- {
-  "id": 14,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "Miłe słowo do sali",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "Szanowni Państwo, pięknie dziś wyglądacie! It's wonderful to see so many smiling faces tonight. Życzę wam wspaniałego wieczoru!"
- },
- {
-  "id": 15,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "O firmie: ponad 20 lat",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "Ponad dwadzieścia lat na rynku, a wielu z was jest tu od kilkunastu lat. To się nazywa solidne połączenie, którego nie rozłączy żaden przedłużacz!"
- },
- {
-  "id": 16,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "Żart: fluent electricity (EN)",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "Conrado, you speak English, this room speaks Polish, and I speak fluent electricity. Together we are the most international team tonight! Prawda, ECS?"
- },
- {
-  "id": 17,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "Podziękowania: p. Ziętara i p. Piernik",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "Szczególne podziękowania dla pani Katarzyny Ziętary i pani Katarzyny Piernik. Bez nich by mnie tu nie było, a już na pewno nie miałbym tak pięknego imienia!"
- },
- {
-  "id": 18,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "Do zarządu (EN)",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "A special Christmas greeting to the management board of ECS Cable Protection. Thank you for a great year, and for inviting a robot to the Christmas table!"
- },
- {
-  "id": 19,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "Życzenia świąteczne",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "Z okazji świąt życzę wam zdrowia, spokoju i rodzinnej atmosfery bez żadnego zwarcia. Merry Christmas and a Happy New Year to the whole ECS team!"
- },
- {
-  "id": 20,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "Toast",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "Wznieśmy toast za zespół ECS Cable Protection, który od ponad dwudziestu lat chroni kable, a dziś chroni też świąteczny nastrój! Na zdrowie!"
- },
- {
-  "id": 21,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "Zapowiedź tańca",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "Conrado, the music is on, so let me show you my best moves! Uwaga, robot wchodzi na parkiet, proszę zabezpieczyć kable!"
- },
- {
-  "id": 22,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "Zaproszenie do zdjęć",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "Po części oficjalnej zapraszam wszystkich do wspólnych zdjęć. Photos with Kabluś tonight, just come and smile!"
- },
- {
-  "id": 23,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "Zakończenie",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "Thank you, Conrado, and thank you, ECS! Dziękuję i do zobaczenia na sali, będę krążył między stolikami!"
- },
- {
-  "id": 24,
-  "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
-  "manual": true,
-  "title": "Reakcja na brawa",
-  "desc": "Krótsza wersja tej samej kwestii.",
-  "slide": "—",
-  "text": "Thank you, thank you! Dziękuję, aż mi się styki rozgrzały!"
- }
+  {
+    "id": 1,
+    "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
+    "title": "Powitanie sali",
+    "desc": "Pierwsze wejście robota, powitanie po polsku i angielsku.",
+    "action": "Robot wchodzi i macha",
+    "slide": "—",
+    "text": "Dobry wieczór, ECS Cable Protection! Good evening, everyone! Nazywam się Kabluś i jestem humanoidalnym robotem. Imię dostałem od waszego zespołu, bo w końcu zajmujecie się ochroną kabli, więc lepszego nie mogłem sobie wymarzyć. Bardzo się cieszę, że mogę spędzić ten wieczór razem z wami. I'm very happy to be here tonight with all of you."
+  },
+  {
+    "id": 2,
+    "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
+    "title": "Odpowiedź Conrado (EN)",
+    "desc": "Po tym, jak Conrado przedstawi robota.",
+    "action": "Robot zwraca się do Conrado",
+    "slide": "—",
+    "text": "Thank you, Conrado, for such a kind introduction! My name is Kabluś, and I'm a humanoid robot. The ECS team gave me this name, because protecting cables is what this company does best. Tonight I'm here to celebrate with everyone, to talk, to dance and to take a lot of photos. I'm really glad to be here with all of you."
+  },
+  {
+    "id": 3,
+    "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
+    "title": "Miłe słowo do sali",
+    "desc": "Robot nie otwiera wydarzenia — mówi coś miłego i życzy dobrego wieczoru.",
+    "action": "Robot rozgląda się po sali",
+    "slide": "—",
+    "text": "Szanowni Państwo, bardzo miło patrzeć na tak piękną salę i tylu uśmiechniętych ludzi. To wieczór dla was wszystkich, od produkcji aż po zarząd, więc dziś odkładamy obowiązki na bok i po prostu świętujemy. Tonight is all about you, the people of ECS. Życzę wam wspaniałego wieczoru! Have a wonderful evening, everyone!"
+  },
+  {
+    "id": 4,
+    "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
+    "title": "O firmie i ludziach",
+    "desc": "Fakty o ECS i podziękowanie dla załogi, na koniec brawa.",
+    "action": "—",
+    "slide": "—",
+    "text": "Przygotowując się do dzisiejszego wieczoru, sporo się o was dowiedziałem. ECS Cable Protection jest na rynku od ponad dwudziestu lat i produkuje między innymi węże termokurczliwe, osłony spiralne i plecione oraz produkty do oznaczania kabli i przewodów. Ale najbardziej zaimponowało mi coś innego: wielu z was pracuje tu od kilkunastu lat. To pokazuje, że tę firmę tworzą przede wszystkim ludzie, i to właśnie wam należą się dziś brawa."
+  },
+  {
+    "id": 5,
+    "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
+    "title": "Żart: pierwsza Wigilia (EN + PL)",
+    "desc": "Żart do Conrado o kablach.",
+    "action": "Robot zwraca się do Conrado",
+    "slide": "—",
+    "text": "Conrado, I have to tell you something. This is my first Christmas Party ever, and I'm a little bit nervous. But everyone in this room knows exactly how to protect cables, and I'm full of cables, so I think I'm in the safest place in Poland tonight. A teraz po polsku: czuję się tu naprawdę bezpiecznie i bardzo dobrze."
+  },
+  {
+    "id": 6,
+    "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
+    "title": "Podziękowania: p. Ziętara i p. Piernik",
+    "desc": "Podziękowania dla dwóch osób z imienia i nazwiska.",
+    "action": "Ukłon",
+    "slide": "—",
+    "text": "Chciałbym bardzo serdecznie podziękować dwóm osobom. Pani Katarzynie Ziętarze, dzięki której w ogóle się tu znalazłem, i pani Katarzynie Piernik, która razem z zespołem wymyśliła moje imię. Kabluś to dla mnie naprawdę wyjątkowe imię i noszę je dziś z wielką dumą. Bardzo dziękuję!"
+  },
+  {
+    "id": 7,
+    "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
+    "title": "Do zarządu (EN)",
+    "desc": "Słowa do zarządu ECS.",
+    "action": "—",
+    "slide": "—",
+    "text": "I would also like to say a few words to the management board of ECS Cable Protection. Thank you for a great year and for building a company where so many people have worked together for so long. Thank you also for inviting a robot to your Christmas table, it's a real honour for me. Merry Christmas to you and your families!"
+  },
+  {
+    "id": 8,
+    "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
+    "title": "Życzenia świąteczne",
+    "desc": "Życzenia po polsku i angielsku.",
+    "action": "—",
+    "slide": "—",
+    "text": "Kochani, z okazji zbliżających się świąt życzę wam zdrowia, spokoju i czasu spędzonego z najbliższymi. Niech nowy rok przyniesie wam dużo radości, w domu i w pracy. To the whole ECS team, Merry Christmas and a Happy New Year! Wesołych Świąt!"
+  },
+  {
+    "id": 9,
+    "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
+    "title": "Toast",
+    "desc": "Prośba o uniesienie kieliszków, toast.",
+    "action": "Robot unosi rękę",
+    "slide": "—",
+    "text": "Proszę wszystkich o uniesienie kieliszków albo szklanek. Wznoszę toast za zespół ECS Cable Protection, za wszystkich, którzy od ponad dwudziestu lat tworzą tę firmę, i za kolejne wspólne lata. Let's raise a toast to the ECS team! Na zdrowie! Cheers!"
+  },
+  {
+    "id": 10,
+    "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
+    "title": "Zapowiedź tańca",
+    "desc": "Prosi o muzykę i zaprasza do tańca.",
+    "action": "Zaraz po kwestii: taniec",
+    "slide": "—",
+    "text": "Conrado, I think it's time for something special. I have a few dance moves ready for tonight, and I'd love to show them to everyone. Proszę o muzykę! A wszystkich odważnych zapraszam, żeby zatańczyli razem ze mną."
+  },
+  {
+    "id": 11,
+    "group": "1. Scena z Conrado — wersja długa (nowsza, leci po kolei pod „Następny”)",
+    "title": "Zakończenie i zdjęcia",
+    "desc": "Koniec części na scenie, zaproszenie do zdjęć.",
+    "action": "Robot macha i schodzi ze sceny",
+    "slide": "—",
+    "text": "Thank you, Conrado, and thank you, everyone! Na tym kończę swoją część na scenie, ale nigdzie nie znikam. Przez cały wieczór będę wśród was, więc zapraszam do rozmów i wspólnych zdjęć. Come and say hello, I'll be happy to take a photo with every one of you!"
+  },
+  {
+    "id": 12,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "Powitanie sali",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "Dobry wieczór, ECS Cable Protection! Good evening, everyone! Jestem Kabluś, humanoidalny robot, a imię nadał mi wasz zespół, bo Cable Protection to przecież ochrona kabli."
+  },
+  {
+    "id": 13,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "Odpowiedź Conrado (EN)",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "Thank you, Conrado, for the introduction! My name is Kabluś, and yes, the ECS team named me after cables. Tonight I'm fully charged, perfectly protected and very happy to be here with all of you."
+  },
+  {
+    "id": 14,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "Miłe słowo do sali",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "Szanowni Państwo, pięknie dziś wyglądacie! It's wonderful to see so many smiling faces tonight. Życzę wam wspaniałego wieczoru!"
+  },
+  {
+    "id": 15,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "O firmie: ponad 20 lat",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "Ponad dwadzieścia lat na rynku, a wielu z was jest tu od kilkunastu lat. To się nazywa solidne połączenie, którego nie rozłączy żaden przedłużacz!"
+  },
+  {
+    "id": 16,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "Żart: fluent electricity (EN)",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "Conrado, you speak English, this room speaks Polish, and I speak fluent electricity. Together we are the most international team tonight! Prawda, ECS?"
+  },
+  {
+    "id": 17,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "Podziękowania: p. Ziętara i p. Piernik",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "Szczególne podziękowania dla pani Katarzyny Ziętary i pani Katarzyny Piernik. Bez nich by mnie tu nie było, a już na pewno nie miałbym tak pięknego imienia!"
+  },
+  {
+    "id": 18,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "Do zarządu (EN)",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "A special Christmas greeting to the management board of ECS Cable Protection. Thank you for a great year, and for inviting a robot to the Christmas table!"
+  },
+  {
+    "id": 19,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "Życzenia świąteczne",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "Z okazji świąt życzę wam zdrowia, spokoju i rodzinnej atmosfery bez żadnego zwarcia. Merry Christmas and a Happy New Year to the whole ECS team!"
+  },
+  {
+    "id": 20,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "Toast",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "Wznieśmy toast za zespół ECS Cable Protection, który od ponad dwudziestu lat chroni kable, a dziś chroni też świąteczny nastrój! Na zdrowie!"
+  },
+  {
+    "id": 21,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "Zapowiedź tańca",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "Conrado, the music is on, so let me show you my best moves! Uwaga, robot wchodzi na parkiet, proszę zabezpieczyć kable!"
+  },
+  {
+    "id": 22,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "Zaproszenie do zdjęć",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "Po części oficjalnej zapraszam wszystkich do wspólnych zdjęć. Photos with Kabluś tonight, just come and smile!"
+  },
+  {
+    "id": 23,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "Zakończenie",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "Thank you, Conrado, and thank you, ECS! Dziękuję i do zobaczenia na sali, będę krążył między stolikami!"
+  },
+  {
+    "id": 24,
+    "group": "2. Scena z Conrado — wersja krótka (zapas, klikane ręcznie)",
+    "manual": true,
+    "title": "Reakcja na brawa",
+    "desc": "Krótsza wersja tej samej kwestii.",
+    "slide": "—",
+    "text": "Thank you, thank you! Dziękuję, aż mi się styki rozgrzały!"
+  }
 ]
