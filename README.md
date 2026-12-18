@@ -22,3 +22,6 @@ Na Railway: deploy z repo, start `npm start`. Volume w `/data` ze zmienną `DATA
 - Pauza (przycisk albo klawisz P) wstrzymuje nagranie w miejscu i wznawia od tego samego momentu — przydatne przy listach nagrodzonych.
 - Po otwarciu panel pobiera nagrania wybranego zestawu do pamięci, więc grają także po zerwaniu internetu (do odświeżenia strony lub zmiany zakładki).
 - „Wgraj pliki” przyjmuje wiele plików naraz; numer na początku nazwy pliku przypisuje nagranie do komendy w bieżącym zestawie.
+
+## Generowanie nagrań (zestaw Bartek)
+Zestawy z polem `tts` w `meta.json` mają przycisk „Generuj nagrania”. Panel robi w ElevenLabs nagrania wszystkich komend, które nie mają aktualnego nagrania (nowych albo ze zmienionym tekstem), głosem z `tts.voice_id`. Potrzebna jest zmienna `ELEVENLABS_API_KEY` w Railway. Bez volume w `/data` nagrania znikną przy kolejnym wdrożeniu i trzeba je wygenerować ponownie.

@@ -52,6 +52,7 @@
   <nav id="tabs"></nav>
   <h1 id="title"></h1>
   <span id="status">Ładuję…</span>
+  <button class="btn" id="gen" hidden>Generuj nagrania</button>
   <label class="btn">Wgraj pliki<input id="bulk" type="file" accept="audio/*" multiple hidden></label>
 </header>
 <main id="list"></main>
@@ -79,6 +80,7 @@ function choose(name) {
   try { localStorage.setItem('set', name); } catch (e) {}
   history.replaceState(null, '', '#' + name);
   const cur = sets.find(s => s.name === name);
+  $('#gen').hidden = !cur.tts;
   $('#title').textContent = cur.title; document.title = cur.label + ' — panel dźwięków';
   const t = $('#tabs'); t.innerHTML = '';
   for (const s of sets) { const b = document.createElement('button'); b.textContent = s.label; b.className = s.name === name ? 'on' : ''; b.onclick = () => s.name !== set && choose(s.name); t.appendChild(b); }
@@ -86,6 +88,26 @@ function choose(name) {
 }
 // Komendy spoza głównej kolejności (grupa Dodatkowe albo znacznik manual) odpala się tylko ręcznie.
 const main = () => cues.filter(c => c.group !== 'Dodatkowe' && !c.manual);
+
+// Generuje w ElevenLabs nagrania komend, które nie mają aktualnego nagrania (nowe albo ze zmienionym tekstem).
+async function generate() {
+  const mySet = set, btn = $('#gen');
+  const st = await (await fetch(`/api/${mySet}/tts`)).json();
+  if (st.error) return setStatus(st.error);
+  if (!st.keySet) return setStatus('Brak ELEVENLABS_API_KEY w Railway — dodaj zmienną i zrób redeploy');
+  if (!st.todo.length) return setStatus('Wszystkie nagrania są aktualne');
+  btn.disabled = true; let done = 0, errs = [];
+  const queue = st.todo.slice();
+  const worker = async () => { while (queue.length) { const id = queue.shift();
+    let r; try { r = await (await fetch(`/api/${mySet}/generate/${id}`, { method: 'POST' })).json(); } catch (e) { r = { error: String(e) }; }
+    if (r.error) errs.push(id + ': ' + r.error);
+    setStatus(`Generuję nagrania ${++done}/${st.todo.length}…`); } };
+  await Promise.all([worker(), worker(), worker()]);
+  btn.disabled = false;
+  if (errs.length) console.log(errs);
+  setStatus(errs.length ? `Błędy przy ${errs.length} nagraniach: ${errs[0]}` : `Wygenerowano ${done} nagrań`);
+  if (mySet === set) load();
+}
 
 async function load() {
   const seq = ++loadSeq, mySet = set, got = {};
@@ -184,6 +206,7 @@ async function send(files, id) {
   if (r.skipped.length) alert('Pominięte pliki:\n' + r.skipped.join('\n'));
 }
 $('#bulk').onchange = e => { send(e.target.files); e.target.value = ''; };
+$('#gen').onclick = generate;
 $('#single').onchange = e => { send(e.target.files, uploadFor); e.target.value = ''; };
 init();
 </script>
