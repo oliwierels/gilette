@@ -49,17 +49,45 @@ const readHashes = s => { try { return JSON.parse(fs.readFileSync(hashFile(s), '
 const writeHash = (s, id, h) => { const all = readHashes(s); all[id] = h; fs.writeFileSync(hashFile(s), JSON.stringify(all)); };
 const isCurrent = (s, c, hashes) => !!findFile(s, c.id) && hashes[c.id] === textHash(c.text);
 
+// sets/<nazwa>/import.json: gotowe nagrania z ElevenLabs pod bezpośrednimi linkami. Serwer pobiera je sam,
+// bez klucza API, o ile tekst komendy się nie zmienił (zgadza się skrót).
+const readImport = s => { try { return JSON.parse(fs.readFileSync(path.join(SETS_DIR, s.name, 'import.json'), 'utf8')); } catch (e) { return {}; } };
+async function fetchAudio(urls) {
+  for (const u of urls.filter(Boolean)) {
+    try { const r = await fetch(u); if (r.ok) { const b = Buffer.from(await r.arrayBuffer()); if (b.length > 1000) return b; } } catch (e) {}
+  }
+  return null;
+}
+async function importOne(s, c, imp) {
+  const e = imp[c.id];
+  if (!e || e.hash !== textHash(c.text)) return false;
+  const buf = await fetchAudio([e.url, e.alt]);
+  if (!buf) return false;
+  removeFile(s, c.id);
+  fs.writeFileSync(path.join(s.uploads, pad(c.id) + '.mp3'), buf);
+  writeHash(s, c.id, e.hash);
+  return true;
+}
+async function importAll(s) {
+  const imp = readImport(s); if (!Object.keys(imp).length) return;
+  const hashes = readHashes(s); let ok = 0;
+  for (const c of s.cues) if (!isCurrent(s, c, hashes) && await importOne(s, c, imp)) ok++;
+  console.log(`Import ${s.name}: pobrano ${ok} nagrań`);
+}
+
 app.get('/api/:set/tts', (req, res) => {
   const s = req.set_;
   if (!s.tts) return res.status(400).json({ error: 'Ten zestaw nie ma generowania nagrań' });
   const hashes = readHashes(s);
-  res.json({ keySet: !!process.env.ELEVENLABS_API_KEY, todo: s.cues.filter(c => !isCurrent(s, c, hashes)).map(c => c.id) });
+  const imp = readImport(s);
+  res.json({ keySet: !!process.env.ELEVENLABS_API_KEY || Object.keys(imp).length > 0, todo: s.cues.filter(c => !isCurrent(s, c, hashes)).map(c => c.id) });
 });
 
 app.post('/api/:set/generate/:id', async (req, res) => {
   const s = req.set_, id = Number(req.params.id), c = s.cues.find(x => x.id === id);
   if (!s.tts) return res.status(400).json({ error: 'Ten zestaw nie ma generowania nagrań' });
   if (!c) return res.status(404).json({ error: 'Nie ma takiej komendy' });
+  if (await importOne(s, c, readImport(s))) return res.json({ ok: true, id, imported: true });
   const key = process.env.ELEVENLABS_API_KEY;
   if (!key) return res.status(500).json({ error: 'Brak zmiennej ELEVENLABS_API_KEY w ustawieniach Railway' });
   try {
@@ -116,4 +144,7 @@ app.post('/api/:set/upload', upload.array('files'), (req, res) => {
 app.delete('/api/:set/audio/:id', (req, res) => { removeFile(req.set_, Number(req.params.id)); res.json({ ok: true }); });
 
 app.use(express.static(path.join(__dirname, 'public')));
-app.listen(PORT, () => console.log(`Panel działa na porcie ${PORT}, zestawy: ${Object.keys(sets).join(', ')}`));
+app.listen(PORT, () => {
+  console.log(`Panel działa na porcie ${PORT}, zestawy: ${Object.keys(sets).join(', ')}`);
+  for (const s of Object.values(sets)) importAll(s).catch(e => console.log('Import', s.name, e.message));
+});
