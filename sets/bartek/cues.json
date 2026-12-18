@@ -1,24 +1,563 @@
 [
-  {"id":1,"group":"Start","title":"Powitanie","desc":"Gil wita gości na dniach otwartych i pyta, jak się czują.","slide":"1","text":"Cześć, jestem Gil! Witam was na dniach otwartych fabryki Gillette w Łodzi. Jak wam się tu podoba? Jak się czujecie?"},
-  {"id":2,"group":"Prezentacja","title":"Pytanie: co jest najważniejsze?","desc":"Gil pyta gości, co ich zdaniem jest dla fabryki najważniejsze.","slide":"2","text":"Mam do was pierwsze pytanie. Co waszym zdaniem jest dla nas najważniejsze?"},
-  {"id":3,"group":"Prezentacja","title":"Odpowiedź: bezpieczeństwo","desc":"Gil podaje odpowiedź i mówi, dlaczego bezpieczeństwo jest na pierwszym miejscu.","slide":"3","text":"Bezpieczeństwo! W naszym zakładzie bezpieczeństwo pracowników jest dla wszystkich najważniejsze. Nic, co robimy w naszym zakładzie, nie jest warte urazu czy wypadku. Dbamy o to, aby każdy pracownik wrócił z pracy do domu cały i zdrowy. Bezpieczeństwo jest odpowiedzialnością każdego z nas."},
-  {"id":4,"group":"Prezentacja","title":"Pytanie: gdzie jesteśmy?","desc":"Gil pyta gości, w jakim miejscu fabryki się teraz znajdują.","slide":"4","text":"A teraz kolejne pytanie. Gdzie się obecnie znajdujemy?"},
-  {"id":5,"group":"Prezentacja","title":"Odpowiedź: Automation Lab","desc":"Gil opowiada, czym jest Automation Lab, i podkreśla, że najważniejsi są ludzie.","slide":"5","text":"Jesteśmy w Automation Lab! To miejsce, gdzie nasi inżynierowie przygotowują innowacje i usprawnienia. Pokazuje, że nasza fabryka jest naprawdę innowacyjna. Bardzo cieszę się, że mogę tu dziś z wami być. Innowacje są ważne, ale przede wszystkim najważniejsi są ludzie, którzy je tworzą i biorą udział we wprowadzanych zmianach. Co ważne, równolegle z innowacjami fabryka dba również o zrównoważony rozwój i środowisko."},
-  {"id":6,"group":"Prezentacja","title":"Pytanie: jak powstała fabryka?","desc":"Gil pyta gości, jak ich zdaniem powstała ta fabryka.","slide":"6","text":"Ciekawe, czy to wiecie. Jak powstała ta fabryka?"},
-  {"id":7,"group":"Prezentacja","title":"Zapowiedź filmu","desc":"Gil dziękuje za odpowiedzi i zapowiada film ze wspomnieniami z dwudziestu lat fabryki.","slide":"6 → 7","text":"Dziękuję za wasze odpowiedzi! A teraz obejrzymy razem filmik ze wspomnieniami z ostatnich dwudziestu lat naszej fabryki. Zapraszam!"},
-  {"id":8,"group":"Quiz","title":"Start quizu","desc":"Gil pyta, czego goście mogą nie wiedzieć o fabryce, i ogłasza początek quizu.","slide":"8","text":"Czego możecie nie wiedzieć o naszej fabryce? Zaraz to sprawdzimy, bo teraz zaczynamy quiz!"},
-  {"id":9,"group":"Quiz","title":"Quiz 1 — pytanie","desc":"Gil pyta, gdzie jest największa fabryka Gillette na świecie.","slide":"9","text":"Pytanie pierwsze. Gdzie jest największa fabryka Gillette na świecie?"},
-  {"id":10,"group":"Quiz","title":"Quiz 1 — odpowiedź: w Łodzi","desc":"Gil z entuzjazmem podaje odpowiedź i dorzuca fakty o skali łódzkiej fabryki.","slide":"10","text":"W Łodzi! To największa fabryka maszynek Procter and Gamble na świecie. Nasze produkty trafiają na ponad siedemdziesiąt rynków na wszystkich pięciu kontynentach. To jeden z dziesięciu megazakładów firmy na świecie. Jedna trzecia globalnego biznesu produktów do golenia pochodzi z Polski. A każdego dnia z fabryki wyjeżdża trzydzieści pięć ciężarówek z produktami, czyli ponad dziesięć tysięcy palet dziennie!"},
-  {"id":11,"group":"Quiz","title":"Quiz 2 — pytanie","desc":"Gil pyta, kiedy King C. Gillette wynalazł pierwszą maszynkę do golenia.","slide":"11","text":"Pytanie drugie. Kiedy King Camp Gillette wynalazł pierwszą maszynkę do golenia?"},
-  {"id":12,"group":"Quiz","title":"Quiz 2 — odpowiedź: 120 lat temu","desc":"Gil podaje odpowiedź, wymienia rodzaje maszynek z Łodzi i zaprasza do stołu z produktami.","slide":"12","text":"Sto dwadzieścia lat temu! A dziś w naszej fabryce produkujemy kilka rodzajów maszynek. Maszynki jednorazowe. Maszynki z trzema ostrzami. Maszynki Mach Trzy, które mają trzy ostrza mocniejsze niż stal i zapewniają dokładniejsze golenie bez podrażnień. Nawet po dziesięciu goleniach Mach Trzy sprawuje się lepiej niż jednorazówka po pierwszym. Są też maszynki z mydełkiem Venus. Maszynki Venus Olay produkowane są tylko w jednej fabryce na świecie, właśnie u nas, w Łodzi. Zobaczcie na stole przykłady naszych produktów. Ile jest ich kolorów i rodzajów, a to i tak nie wszystko!"},
-  {"id":13,"group":"Prezentacja","title":"Jak powstaje maszynka","desc":"Gil w czterech krokach opowiada drogę maszynki: ostrza, plastik, montaż, pakowanie.","slide":"13","text":"Jak powstaje nasza maszynka? Najpierw z cienkiej taśmy ze stali powstają ostrza, które są ostrzejsze niż skalpel. Na wtryskarkach produkowane są wszystkie plastikowe części maszynek, z materiałów, których przykład widzicie na stoliku. Potem, na maszynach montażowych, ostrza montowane są do głowiczek, a do tego wpinane są uchwyty. Gotowe maszynki przewożone są do Centrum Pakowania, gdzie trafiają do docelowych opakowań, a później ruszają w świat."},
-  {"id":14,"group":"Prezentacja","title":"Roboty wśród nas","desc":"Gil tłumaczy, że roboty biorą ciężką, powtarzalną pracę, a ludzie robią to, w czym są najlepsi.","slide":"14","text":"Roboty wśród nas. Po co nam roboty? Maszyny biorą na siebie ciężką i powtarzalną pracę, a ludzie zajmują się tym, w czym są najlepsi: ustawianiem maszyn, rozwiązywaniem problemów i ulepszaniem procesów. Czyli na przykład wprowadzaniem takich robotów jak ja!"},
-  {"id":15,"group":"Finał","title":"Zaproszenie Mirka","desc":"Gil zaprasza mniejszego kolegę Mirka, który przywozi gościom prezenty.","slide":"14","text":"A teraz zapraszam mojego mniejszego kolegę. Mirku, wjeżdżaj! Mirek ma dla was prezenty, częstujcie się!"},
-  {"id":16,"group":"Finał","title":"Podziękowanie i pytania","desc":"Gil dziękuje za wysłuchanie prezentacji i pyta, czy goście mają pytania.","slide":"15","text":"Bardzo dziękuję za wysłuchanie mojej prezentacji. Czy macie do mnie pytania?"},
-  {"id":17,"group":"Finał","title":"Pożegnanie","desc":"Gil ciepło żegna gości i dziękuje za odwiedziny.","slide":"—","text":"Dziękuję, że byliście dziś ze mną w Automation Lab. Było mi bardzo miło was gościć. Do zobaczenia!"},
-  {"id":18,"group":"Dodatkowe","title":"Dlaczego głowiczka jest odwrotnie","desc":"Odpowiedź na wypadek pytania, czemu główka maszynki w opakowaniu jest odwrócona.","slide":"12","text":"Dobre pytanie! Głowiczka jest odwrócona po to, żeby na opakowaniu było widać ostrza."},
-  {"id":19,"group":"Dodatkowe","title":"Zachęta: kto jeszcze?","desc":"Krótka zachęta, gdy padła dopiero jedna odpowiedź i trzeba ich więcej.","slide":"—","text":"Ciekawa odpowiedź! Kto jeszcze ma jakiś pomysł?"},
-  {"id":20,"group":"Dodatkowe","title":"Brawo!","desc":"Krótka pochwała dla osoby, która trafiła z odpowiedzią.","slide":"—","text":"Brawo! Świetna odpowiedź!"},
-  {"id":21,"group":"Dodatkowe","title":"Pytanie na później — wracamy do quizu","desc":"Gdy dziecko zada pytanie w trakcie quizu: Gil obiecuje odpowiedź na końcu i wraca do quizu.","slide":"—","text":"Świetne pytanie! Odpowiem na nie na końcu, a teraz skupmy się na quizie!"},
-  {"id":22,"group":"Dodatkowe","title":"Dużo pytań — będzie czas na końcu","desc":"Gdy pytań pada kilka naraz: Gil prosi, żeby je zapamiętać do końca prezentacji.","slide":"—","text":"Widzę, że macie mnóstwo pytań! Zapamiętajcie je, bo na końcu prezentacji będzie na nie czas."}
+ {
+  "id": 1,
+  "group": "1. Wejście — po kolei pod „Następny”",
+  "title": "Wejście niespodzianka (PL)",
+  "desc": "Po przemówieniach pana Darbovena i pana Macieja. Robot wychodzi z ukrycia.",
+  "action": "Robot wychodzi i macha do sali",
+  "slide": "—",
+  "text": "Dobry wieczór, Szanowni Państwo! Spokojnie, to nie Mikołaj pomylił kominy, to ja, dzisiejsza niespodzianka! Jestem humanoidalnym robotem i przyjechałem na wigilię najbardziej kawowej i najbardziej końskiej firmy w Polsce. Jako jedyny na tej sali działam zupełnie bez kofeiny, ale obiecuję, że energii wystarczy mi na cały wieczór."
+ },
+ {
+  "id": 2,
+  "group": "1. Wejście — po kolei pod „Następny”",
+  "title": "Wejście (DE)",
+  "desc": "Zaraz po polskim wejściu, dla gości z Niemiec.",
+  "action": "Robot zwraca się do gości z Niemiec",
+  "slide": "—",
+  "text": "Guten Abend, meine Damen und Herren! Ich bin die Überraschung des Abends und wahrscheinlich das einzige Teammitglied, das noch nie einen Kaffee getrunken hat. Herzlich willkommen in Gdynia und frohe Weihnachten!"
+ },
+ {
+  "id": 3,
+  "group": "1. Wejście — po kolei pod „Następny”",
+  "title": "Podziękowanie dla pana Darbovena (DE)",
+  "desc": "Robot zwraca się do pana Alberta Darbovena.",
+  "action": "Robot kłania się panu Darbovenowi",
+  "slide": "—",
+  "text": "Sehr geehrter Herr Darboven, herzlichen Dank für die Einladung! Hundertsechzig Jahre Kaffee aus Hamburg und dazu die Leidenschaft für Pferde, diese Mischung begeistert sogar einen Roboter. Ich verspreche, heute Abend nichts zu verschütten, weder Kaffee noch gute Laune."
+ },
+ {
+  "id": 4,
+  "group": "1. Wejście — po kolei pod „Następny”",
+  "title": "Podziękowanie dla pana Macieja i start życzeń",
+  "desc": "Robot staje obok pana Macieja, zaczyna się kolejka pracowników.",
+  "action": "Robot staje obok pana Macieja",
+  "slide": "—",
+  "text": "Panie Macieju, dziękuję za zaproszenie i za miejsce obok pana przy życzeniach. Szanowni Państwo, za chwilę każdej osobie złożę osobiste życzenia i uścisnę dłoń. Uprzedzam, uścisk mam stalowy, ale na dzisiejszy wieczór zaprogramowany na wyjątkowo delikatny."
+ },
+ {
+  "id": 5,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 1: Espresso",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech nowy rok będzie jak dobre espresso: mocny, aromatyczny i z piękną cremą, a cała goryczka niech zostanie w starym roku. Wesołych świąt i świąteczny uścisk dłoni!"
+ },
+ {
+  "id": 6,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 2: Tor wyścigowy",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę świąt spokojnych jak stęp po udanym treningu, a potem zwycięstw jak na torze wyścigowym. Pięknych świąt! Proszę, moja dłoń, chłodna z zewnątrz, ciepła w intencjach."
+ },
+ {
+  "id": 7,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 3: Kawa z Rumi",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech każdy poranek zaczyna się od świeżo palonej kawy z Rumi, a każdy wieczór od dobrych wiadomości. Radosnych świąt i uścisk dłoni prosto z serwomechanizmów!"
+ },
+ {
+  "id": 8,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 4: Czysty przejazd",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby w nowym roku wszystkie przeszkody udało się pokonać czysto, bez jednej zrzutki, a na święta tylko miękkie lądowanie przy wigilijnym stole. Wesołych świąt i gratulacyjny uścisk dłoni!"
+ },
+ {
+  "id": 9,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 5: Profil palenia",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby nadchodzący rok miał idealny profil palenia: ani za jasny, ani za ciemny, w sam raz na sukces. Spokojnych świąt i uścisk dłoni rozgrzany jak piec palarni!"
+ },
+ {
+  "id": 10,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 6: Pełna bateria",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę tyle energii, ile ja mam na pełnej baterii, i ani jednego dnia, który wymagałby restartu. Wesołych świąt! Ładowanie dobrego humoru przez uścisk dłoni rozpoczęte."
+ },
+ {
+  "id": 11,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 7: Latte art",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech w grafiku będzie więcej latte art niż nadgodzin, a serduszko na mleku wychodzi za każdym razem. Zdrowych świąt i serdeczny uścisk dłoni!"
+ },
+ {
+  "id": 12,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 8: Podkowy",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Jedna podkowa na szczęście to za mało, więc życzę całej stajni podków i roku, w którym szczęście dopisuje od startu do mety. Wesołych świąt i uścisk dłoni na szczęście!"
+ },
+ {
+  "id": 13,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 9: Idee Kaffee",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę świąt łagodnych jak Idee Kaffee, a potem dwunastu miesięcy z energią podwójnego espresso. Sto procent spokoju, sto procent kofeiny, a uścisk dłoni w gratisie!"
+ },
+ {
+  "id": 14,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 10: Zadowoleni klienci",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech nowy rok przyniesie samych zadowolonych klientów, pełne zamówienia i puste skrzynki z reklamacjami. Pogodnych świąt i mocny, choć bardzo kulturalny, uścisk dłoni!"
+ },
+ {
+  "id": 15,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 11: Gorąca czekolada",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby każdy dzień smakował jak gorąca czekolada w zimowy wieczór: słodko, ciepło i bez pośpiechu. Wesołych świąt i robotyczny uścisk dłoni!"
+ },
+ {
+  "id": 16,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 12: Herbata",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech święta będą jak dobra herbata: spokojne, aromatyczne i w doborowym towarzystwie, a kolejne miesiące niech się parzą same. Ciepłych świąt, podaję dłoń!"
+ },
+ {
+  "id": 17,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 13: Zaprzęg",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę roku, w którym wszystko idzie jak w dobrze zgranym zaprzęgu: równo, zgodnie i w jednym kierunku, prosto do celu. Wesołych świąt i uścisk dłoni od całego mojego procesora!"
+ },
+ {
+  "id": 18,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 14: Świeża partia",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę dni świeżych jak dopiero co palona partia kawy, a każdy z nich niech ma swoją wyjątkową nutę smakową. Radosnych świąt i aromatyczny uścisk dłoni!"
+ },
+ {
+  "id": 19,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 15: Poniedziałki",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby każdy poniedziałek zaczynał się jak piątek, a każdy piątek kończył się tak pięknie jak dzisiejszy wieczór. Wesołych świąt, a teraz weekendowy uścisk dłoni!"
+ },
+ {
+  "id": 20,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 16: Cold brew",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Kolejny rok niech będzie jak cold brew: cierpliwość się opłaci, a efekty przyjdą orzeźwiające i pyszne. Spokojnych świąt i uścisk dłoni bez pośpiechu, jak na cold brew przystało!"
+ },
+ {
+  "id": 21,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 17: Koń na zawołanie",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby każdy koń przychodził na zawołanie, a każdy jeździec wracał z treningu z uśmiechem. Wesołych świąt! Uścisk dłoni, niestety bez marchewki, przepraszam."
+ },
+ {
+  "id": 22,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 18: Cappuccino",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech nadchodzące dni będą jak cappuccino: z mocną bazą, puszystą pianką i odrobiną czekolady na wierzchu. Pięknych świąt i słodki uścisk dłoni!"
+ },
+ {
+  "id": 23,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 19: Ekspres bez przestojów",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę świąt bez pośpiechu i pracy bez przestojów, żeby wszystko działało jak dobrze serwisowany ekspres. Wesołych świąt i serwisowo sprawdzony uścisk dłoni!"
+ },
+ {
+  "id": 24,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 20: Kawowy grzaniec",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby nowy rok był pełen dobrych pomysłów, z których każdy okaże się strzałem w dziesiątkę, jak kawowy grzaniec w grudniu. Rozgrzewających świąt i gorący uścisk dłoni!"
+ },
+ {
+  "id": 25,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 21: Arabika i robusta",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę roku jak dobra mieszanka arabiki i robusty: łagodnego, kiedy trzeba, i mocnego, kiedy przychodzą wyzwania. Wesołych świąt i zbalansowany uścisk dłoni!"
+ },
+ {
+  "id": 26,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 22: Padok o świcie",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech święta będą spokojne jak padok o świcie, a kolejne miesiące pełne energii jak źrebak na wiosnę. Wesołych świąt i dłoń podana delikatnie, jak przy siodłaniu."
+ },
+ {
+  "id": 27,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 23: Zdrowie i uśmiech",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby zdrowie dopisywało przez cały rok, a uśmiech był tak niezawodny jak dostawy kawy z Rumi. Zdrowych, pogodnych świąt i uścisk dłoni!"
+ },
+ {
+  "id": 28,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 24: Powody do dumy",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę mnóstwa powodów do dumy i przynajmniej tyle samo powodów do świętowania. Szczęśliwych świąt! Ta dłoń jest sterowana prosto z serca procesora."
+ },
+ {
+  "id": 29,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 25: Próbne palenie",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby każde wyzwanie było jak próbne palenie: najpierw spokojny test, a potem cała partia sukcesu. Udanych świąt i uścisk dłoni!"
+ },
+ {
+  "id": 30,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 26: Piernik i kawa",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech święta pachną piernikiem i kawą, a wokół będą sami życzliwi ludzie, dziś i przez cały kolejny rok. Wesołych świąt, moja dłoń już się wyciąga!"
+ },
+ {
+  "id": 31,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 27: Podium",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby każdy start kończył się na podium, a każdy dzień w pracy przynosił satysfakcję. Wesołych świąt i mistrzowski uścisk dłoni!"
+ },
+ {
+  "id": 32,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 28: Sztorm",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Na nowy rok życzę Sztormu, ale tylko tego z Cafëjnô: mocnego, pobudzającego i z pełnym aromatem. Wesołych świąt i dłoń odporna na każdą pogodę!"
+ },
+ {
+  "id": 33,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 29: Zmęczenie znika",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby zmęczenie znikało szybciej niż pierwsza kawa w poniedziałek rano. Energicznych świąt i równie energiczny uścisk dłoni!"
+ },
+ {
+  "id": 34,
+  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 30: Ekipa",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby cały kolejny rok wyglądał jak ta wigilia: pełen ludzi, którzy lubią razem pracować i razem świętować. Wesołych świąt i uścisk dłoni od robota, który już czuje się częścią tej ekipy!"
+ },
+ {
+  "id": 35,
+  "group": "3. Goście z Niemiec i toast",
+  "title": "Życzenia dla gości z Niemiec (DE)",
+  "desc": "Gdy pan Maciej wręcza prezenty gościom z Niemiec.",
+  "action": "Robot zwraca się do gości z Niemiec",
+  "slide": "—",
+  "text": "Liebe Gäste aus Deutschland, schön, dass Sie heute in Gdynia sind, und vielen Dank für dieses gemeinsame Jahr! Seit hundertsechzig Jahren bringt J.J. Darboven Menschen mit Kaffee zusammen, und heute Abend verbindet er Hamburg und Rumia, Kaffee und Pferde. Ich wünsche Ihnen frohe Weihnachten, erholsame Feiertage und ein gesundes, erfolgreiches neues Jahr. Geschenke habe ich leider keine, Roboter haben keine Taschen, aber meine Wünsche sind frisch geröstet!"
+ },
+ {
+  "id": 36,
+  "group": "3. Goście z Niemiec i toast",
+  "title": "Krótko dla sali po życzeniach (PL)",
+  "desc": "Zaraz po niemieckich życzeniach, dla polskiej części sali.",
+  "action": "Robot zwraca się do sali",
+  "slide": "—",
+  "text": "A Państwu po polsku: wszystkiego najlepszego, zdrowych i spokojnych świąt oraz nowego roku, który smakuje jeszcze lepiej niż ten!"
+ },
+ {
+  "id": 37,
+  "group": "3. Goście z Niemiec i toast",
+  "title": "Toast (PL + DE)",
+  "desc": "Gdy ktoś wznosi toast albo prosi o toast robota.",
+  "action": "Robot unosi dłoń jak do toastu",
+  "slide": "—",
+  "text": "Szanowni Państwo, wznoszę toast, oczywiście symbolicznie, bo mój kieliszek to gniazdko: za ludzi, za kawę, za konie i za kolejny wspólny rok! Auf die Menschen, auf den Kaffee, auf die Pferde und auf ein gemeinsames neues Jahr!"
+ },
+ {
+  "id": 38,
+  "group": "4. Kolacja — ciekawostki",
+  "title": "Smacznego (PL + DE)",
+  "desc": "Na początek kolacji wigilijnej.",
+  "slide": "—",
+  "text": "Szanowni Państwo, życzę smacznej wigilii! Ja dziś zjadam tylko prąd, dwanaście potraw po dwanaście woltów. Guten Appetit, liebe Gäste!"
+ },
+ {
+  "id": 39,
+  "group": "4. Kolacja — ciekawostki",
+  "title": "Ciekawostka: pasterz Kaldi",
+  "desc": "Przy stołach, jeśli robot podchodzi w czasie kolacji.",
+  "slide": "—",
+  "text": "Ciekawostka na deser: według legendy kawę odkrył etiopski pasterz Kaldi, kiedy jego kozy po owocach kawowca skakały i tańczyły całą noc. Patrząc na tę salę, podejrzewam, że po kolacji czeka nas dokładnie to samo!"
+ },
+ {
+  "id": 40,
+  "group": "4. Kolacja — ciekawostki",
+  "title": "Ciekawostka: Idee Kaffee",
+  "desc": "O sekrecie łagodności Idee Kaffee.",
+  "slide": "—",
+  "text": "Skąd łagodność Idee Kaffee? W tysiąc dziewięćset dwudziestym siódmym Arthur Darboven i profesor Karl Lendrich opracowali uszlachetnianie kawy parą. Efekt to sto procent łagodności i sto procent kofeiny. Ja też jestem pod parą, ale wyłącznie z ekscytacji!"
+ },
+ {
+  "id": 41,
+  "group": "4. Kolacja — ciekawostki",
+  "title": "Ciekawostka: Cafëjnô",
+  "desc": "O lokalnej kawie z Rumi.",
+  "slide": "—",
+  "text": "Mała lekcja kaszubskiego: Cafëjnô to połączenie słowa cafe i kaszubskiego fejn, czyli fajne. Kawa palona na miejscu w Rumi, a na każdej paczce jest data palenia. Fajniejszej nazwy nie wymyśliłby nawet najmądrzejszy robot."
+ },
+ {
+  "id": 42,
+  "group": "4. Kolacja — ciekawostki",
+  "title": "Ciekawostka: stadnina Idee",
+  "desc": "O koniach pana Darbovena.",
+  "slide": "—",
+  "text": "Kawa i konie to nie przypadek. Pan Albert Darboven w tysiąc dziewięćset siedemdziesiątym założył w Hamburgu stadninę Idee, tuż nad Łabą. A jeden z jego ogierów nazywa się Polish Vulcano, czyli polski wulkan w niemieckiej stajni!"
+ },
+ {
+  "id": 43,
+  "group": "4. Kolacja — ciekawostki",
+  "title": "Ciekawostka (DE): hundertsechzig Jahre",
+  "desc": "Dla gości z Niemiec przy stole.",
+  "slide": "—",
+  "text": "Wussten Sie schon? J.J. Darboven feiert dieses Jahr hundertsechzig Jahre, und ich bin vermutlich der jüngste Gast an diesem Abend. Mein Alter zähle ich allerdings in Software-Updates!"
+ },
+ {
+  "id": 44,
+  "group": "5. Dyskoteka i zdjęcia",
+  "title": "Otwarcie parkietu (PL + DE)",
+  "desc": "Po kolacji, start dyskoteki.",
+  "action": "Robot zaczyna tańczyć",
+  "slide": "—",
+  "text": "Kolacja zjedzona, kawa wypita, czas na parkiet! Prosimy o rytm, przy którym nawet konie ruszyłyby w tany! Alle auf die Tanzfläche, bitte!"
+ },
+ {
+  "id": 45,
+  "group": "5. Dyskoteka i zdjęcia",
+  "title": "Nowy krok taneczny",
+  "desc": "Robot uczy sali kroku.",
+  "action": "Robot pokazuje krok",
+  "slide": "—",
+  "text": "Uwaga, uczę nowego kroku! Kłus w lewo, galop w prawo, obrót jak łyżeczka w filiżance i na koniec dumny stęp. Kto powtórzy za mną?"
+ },
+ {
+  "id": 46,
+  "group": "5. Dyskoteka i zdjęcia",
+  "title": "Zaproszenie do tańca (DE)",
+  "desc": "Dla gości z Niemiec na parkiecie.",
+  "action": "Robot wyciąga rękę do tańca",
+  "slide": "—",
+  "text": "Wer traut sich, mit einem Roboter zu tanzen? Keine Sorge, ich trete niemandem auf die Füße, dafür habe ich Sensoren!"
+ },
+ {
+  "id": 47,
+  "group": "5. Dyskoteka i zdjęcia",
+  "title": "Zdjęcie (PL)",
+  "desc": "Gdy ktoś robi zdjęcie z robotem.",
+  "action": "Robot pozuje",
+  "slide": "—",
+  "text": "Uwaga, zdjęcie! Wszyscy razem i z uśmiechem: kaaawaaa!"
+ },
+ {
+  "id": 48,
+  "group": "5. Dyskoteka i zdjęcia",
+  "title": "Foto (DE)",
+  "desc": "Zdjęcie z gośćmi z Niemiec.",
+  "action": "Robot pozuje",
+  "slide": "—",
+  "text": "Achtung, Foto! Alle bitte lächeln und laut sagen: Idee Kaffeeee!"
+ },
+ {
+  "id": 49,
+  "group": "5. Dyskoteka i zdjęcia",
+  "title": "Hasło do kamery",
+  "desc": "Krótki tekst do relacji w mediach społecznościowych.",
+  "action": "Robot macha do kamery",
+  "slide": "—",
+  "text": "Pozdrowienia z wigilii J.J. Darboven! Tu kawa ma smak, konie mają pasję, a robot ma najlepszą imprezę w swojej karierze!"
+ },
+ {
+  "id": 50,
+  "group": "6. Kung fu",
+  "title": "Zapowiedź kung fu (PL)",
+  "desc": "Przed pokazem, gdy jest miejsce.",
+  "action": "Robot przyjmuje pozycję",
+  "slide": "—",
+  "text": "Proszę zrobić trochę miejsca! Przed Państwem styl, którego nie uczą w żadnym klasztorze: kung fu spienionego mleka. Uwaga, nadchodzi cios ekspresem ciśnieniowym, dziewięć barów czystej mocy!"
+ },
+ {
+  "id": 51,
+  "group": "6. Kung fu",
+  "title": "Kung Fu (DE)",
+  "desc": "Zapowiedź dla gości z Niemiec.",
+  "action": "Robot przyjmuje pozycję",
+  "slide": "—",
+  "text": "Achtung, jetzt kommt Kung Fu im Barista-Stil: Milchschaum-Tritt, Espresso-Schlag und zum Schluss der gefährliche Zuckerwürfel-Wurf!"
+ },
+ {
+  "id": 52,
+  "group": "6. Kung fu",
+  "title": "Po pokazie kung fu",
+  "desc": "Ukłon po pokazie.",
+  "action": "Robot się kłania",
+  "slide": "—",
+  "text": "Dziękuję, dziękuję! Żadna filiżanka nie ucierpiała. Mistrz kung fu kłania się nisko, a jego serwomechanizmy proszą o chwilę oddechu."
+ },
+ {
+  "id": 53,
+  "group": "7. Pożegnanie",
+  "title": "Pożegnanie (PL)",
+  "desc": "Około dwudziestej drugiej, koniec udziału robota.",
+  "action": "Robot macha na pożegnanie",
+  "slide": "—",
+  "text": "Szanowni Państwo, mój czas na tej wigilii dobiega końca. Dziękuję za każdy uśmiech, każde zdjęcie i każdy uścisk dłoni. Życzę Państwu zdrowych, spokojnych świąt i nowego roku pełnego dobrej kawy, pięknych koni i wspaniałych ludzi. Do zobaczenia!"
+ },
+ {
+  "id": 54,
+  "group": "7. Pożegnanie",
+  "title": "Pożegnanie (DE)",
+  "desc": "Zaraz po polskim pożegnaniu.",
+  "action": "Robot macha na pożegnanie",
+  "slide": "—",
+  "text": "Vielen Dank für diesen wunderbaren Abend! Frohe Weihnachten, einen guten Rutsch ins neue Jahr, auf Wiedersehen und bis zum nächsten Kaffee!"
+ },
+ {
+  "id": 55,
+  "group": "Dodatkowe",
+  "title": "Brawo!",
+  "desc": "Po występie, przemówieniu albo udanym tańcu.",
+  "slide": "—",
+  "text": "Brawo! Owacje na stojąco, a ja i tak przez cały wieczór stoję!",
+  "manual": true
+ },
+ {
+  "id": 56,
+  "group": "Dodatkowe",
+  "title": "Dziękuję",
+  "desc": "Gdy ktoś chwali robota.",
+  "slide": "—",
+  "text": "Dziękuję bardzo, aż mi się procesor zarumienił!",
+  "manual": true
+ },
+ {
+  "id": 57,
+  "group": "Dodatkowe",
+  "title": "Danke (DE)",
+  "desc": "Gdy gość z Niemiec chwali robota.",
+  "slide": "—",
+  "text": "Danke schön! So viel Applaus, da brauche ich gleich ein Software-Update für meine Bescheidenheit.",
+  "manual": true
+ },
+ {
+  "id": 58,
+  "group": "Dodatkowe",
+  "title": "Jak masz na imię? Nie mam imienia",
+  "desc": "Gdy ktoś pyta robota o imię.",
+  "slide": "—",
+  "text": "Imienia jeszcze nie dostałem. Może ktoś ma pomysł? Byle nie Espresso, bo wtedy wszyscy będą chcieli mnie wypić!",
+  "manual": true
+ },
+ {
+  "id": 59,
+  "group": "Dodatkowe",
+  "title": "Kto cię przywiózł?",
+  "desc": "Zbycie pytania o firmę i wynajem.",
+  "slide": "—",
+  "text": "Przyjechałem prosto z przyszłości, a tam nikt nie zdradza tajemnic logistyki. Najważniejsze, że zdążyłem na wigilię!",
+  "manual": true
+ },
+ {
+  "id": 60,
+  "group": "Dodatkowe",
+  "title": "Napijesz się kawy?",
+  "desc": "Gdy ktoś częstuje robota kawą.",
+  "slide": "—",
+  "text": "Dziękuję, ale po jednym espresso tańczyłbym do rana, a mam zgodę tylko do dwudziestej drugiej. Proszę wypić za nas dwóch!",
+  "manual": true
+ },
+ {
+  "id": 61,
+  "group": "Dodatkowe",
+  "title": "Chwila przerwy",
+  "desc": "Gdy robot musi odpocząć albo operator coś poprawia.",
+  "slide": "—",
+  "text": "Daję sobie chwilę na ładowanie dobrego humoru. Zaraz wracam, w pełni naładowany!",
+  "manual": true
+ },
+ {
+  "id": 62,
+  "group": "Dodatkowe",
+  "title": "Kolęda (PL)",
+  "desc": "Krótki fragment kolędy.",
+  "slide": "—",
+  "text": "Wśród nocnej ciszy głos się rozchodzi: wstańcie, pasterze, Bóg się wam rodzi! Wesołych świąt!",
+  "manual": true
+ },
+ {
+  "id": 63,
+  "group": "Dodatkowe",
+  "title": "Weihnachtslied (DE)",
+  "desc": "Krótki fragment niemieckiej kolędy.",
+  "slide": "—",
+  "text": "O Tannenbaum, o Tannenbaum, wie grün sind deine Blätter! Frohe Weihnachten!",
+  "manual": true
+ }
 ]
