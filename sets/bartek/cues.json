@@ -37,7 +37,7 @@
  },
  {
   "id": 5,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 1: Espresso",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -46,7 +46,7 @@
  },
  {
   "id": 6,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 2: Tor wyścigowy",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -55,7 +55,7 @@
  },
  {
   "id": 7,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 3: Kawa z Rumi",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -64,7 +64,7 @@
  },
  {
   "id": 8,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 4: Czysty przejazd",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -73,7 +73,7 @@
  },
  {
   "id": 9,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 5: Profil palenia",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -82,7 +82,7 @@
  },
  {
   "id": 10,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 6: Pełna bateria",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -91,7 +91,7 @@
  },
  {
   "id": 11,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 7: Latte art",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -100,7 +100,7 @@
  },
  {
   "id": 12,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 8: Podkowy",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -109,7 +109,7 @@
  },
  {
   "id": 13,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 9: Idee Kaffee",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -118,7 +118,7 @@
  },
  {
   "id": 14,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 10: Zadowoleni klienci",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -127,7 +127,7 @@
  },
  {
   "id": 15,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 11: Gorąca czekolada",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -136,7 +136,7 @@
  },
  {
   "id": 16,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 12: Herbata",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -145,7 +145,7 @@
  },
  {
   "id": 17,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 13: Zaprzęg",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -154,7 +154,7 @@
  },
  {
   "id": 18,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 14: Świeża partia",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -163,7 +163,7 @@
  },
  {
   "id": 19,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 15: Poniedziałki",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -172,7 +172,7 @@
  },
  {
   "id": 20,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 16: Cold brew",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -181,7 +181,7 @@
  },
  {
   "id": 21,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 17: Koń na zawołanie",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -190,7 +190,7 @@
  },
  {
   "id": 22,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 18: Cappuccino",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -199,7 +199,7 @@
  },
  {
   "id": 23,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 19: Ekspres bez przestojów",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -208,7 +208,7 @@
  },
  {
   "id": 24,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 20: Kawowy grzaniec",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -217,7 +217,7 @@
  },
  {
   "id": 25,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 21: Arabika i robusta",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -226,7 +226,7 @@
  },
  {
   "id": 26,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 22: Padok o świcie",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -235,7 +235,7 @@
  },
  {
   "id": 27,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 23: Zdrowie i uśmiech",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -244,7 +244,7 @@
  },
  {
   "id": 28,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 24: Powody do dumy",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -253,7 +253,7 @@
  },
  {
   "id": 29,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 25: Próbne palenie",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -262,7 +262,7 @@
  },
  {
   "id": 30,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 26: Piernik i kawa",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -271,7 +271,7 @@
  },
  {
   "id": 31,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 27: Podium",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -280,7 +280,7 @@
  },
  {
   "id": 32,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 28: Sztorm",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -289,7 +289,7 @@
  },
  {
   "id": 33,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 29: Zmęczenie znika",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -298,7 +298,7 @@
  },
  {
   "id": 34,
-  "group": "2. Życzenia dla pracowników — każde inne, po kolei pod „Następny”",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
   "title": "Życzenia 30: Ekipa",
   "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
   "action": "Robot podaje dłoń",
@@ -307,7 +307,377 @@
  },
  {
   "id": 35,
-  "group": "3. Goście z Niemiec i toast",
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 31: Flat white",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech kolejne miesiące smakują jak flat white: aksamitnie, w równowadze i bez zbędnej piany. Pogodnego świętowania i ciepły uścisk dłoni!"
+ },
+ {
+  "id": 36,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 32: Galop przez styczeń",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby styczeń minął w galopie, luty w kłusie, a cała reszta roku w świetnej formie. Wesołych świąt i sportowy uścisk dłoni!"
+ },
+ {
+  "id": 37,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 33: Kompas",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby w nowym sezonie nie zabrakło ani dobrego kierunku, ani dobrego towarzystwa w drodze. Spokojnych świąt, a teraz moja dłoń w roli kompasu!"
+ },
+ {
+  "id": 38,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 34: Kofeina i spokój",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę dokładnie tyle kofeiny, ile trzeba do działania, i tyle spokoju, ile trzeba do odpoczynku. Udanego świętowania i rzetelny uścisk dłoni!"
+ },
+ {
+  "id": 39,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 35: Pełny kubek",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech kubek z kawą zawsze będzie pełny, a kalendarz zawsze trochę pusty. Wesołych świąt i uścisk dłoni z porcją optymizmu!"
+ },
+ {
+  "id": 40,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 36: Siodło",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę pewnego siodła, spokojnego konia i jazdy, po której chce się wracać do stajni z uśmiechem. Ciepłych świąt, oto grzeczna, choć metalowa dłoń!"
+ },
+ {
+  "id": 41,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 37: Święta zaparzone",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech święta zaparzą się same, a jedynym zadaniem będzie wybranie ulubionego kubka. Smacznej wigilii i uścisk dłoni na deser!"
+ },
+ {
+  "id": 42,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 38: Ziarno pracy",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby każde ziarno pracy w tym roku wydało najlepszy możliwy smak. Radosnego świętowania i uścisk dłoni z nutą czekolady!"
+ },
+ {
+  "id": 43,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 39: Trening",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby każdy trening przynosił postęp, a każda przerwa prawdziwy odpoczynek. Wesołych świąt i uścisk dłoni godny mistrza ujeżdżenia!"
+ },
+ {
+  "id": 44,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 40: Ekipa jak kawa",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby w pracy zawsze była obok ekipa, na którą można liczyć tak jak na poranną kawę. Spokojnych świąt i koleżeński uścisk dłoni!"
+ },
+ {
+  "id": 45,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 41: Zimowa herbata",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech zimowe wieczory pachną herbatą z korzeniami, a nowy sezon przyniesie same miłe niespodzianki. Wesołych świąt i uścisk dłoni z cynamonem!"
+ },
+ {
+  "id": 46,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 42: Przeszkoda z gracją",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę drogi bez kłopotów, a jeśli już coś stanie na trasie, to tylko taka przeszkoda, którą bierze się z gracją. Pięknych świąt i elegancki uścisk dłoni!"
+ },
+ {
+  "id": 47,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 43: Podwójna porcja",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Na święta życzę podwójnej porcji odpoczynku, a w nowym roku podwójnej porcji sukcesów. Wesołych świąt i podwójnie serdeczny uścisk dłoni!"
+ },
+ {
+  "id": 48,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 44: Piernik",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby każdy dzień miał w sobie trochę słodyczy, trochę charakteru i dużo ciepła, jak dobry piernik. Wesołych świąt i uścisk dłoni świeżo z pieca!"
+ },
+ {
+  "id": 49,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 45: Dostawy na czas",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby każda dostawa dojeżdżała na czas, a każdy plan działał lepiej, niż było w grafiku. Wesołych świąt i punktualny uścisk dłoni!"
+ },
+ {
+  "id": 50,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 46: Rozgrzewka",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech każda poranna rozgrzewka kończy się świetnym dniem, a każdy wieczór zasłużonym odpoczynkiem. Spokojnych świąt i dynamiczny uścisk dłoni!"
+ },
+ {
+  "id": 51,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 47: Uśmiech klienta",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby każdy klient wychodził z uśmiechem, a każda rozmowa kończyła się dobrą kawą. Wesołych świąt i firmowy uścisk dłoni!"
+ },
+ {
+  "id": 52,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 48: Latte macchiato",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby rok był jak latte macchiato: warstwa spokoju, warstwa energii i odrobina słodyczy na górze. Pogodnych świąt i warstwowo serdeczny uścisk dłoni!"
+ },
+ {
+  "id": 53,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 49: Pełne żłoby",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę pełnych żłobów, czystych boksów i koni w świetnej formie przez cały rok. Wesołych świąt i uścisk dłoni prosto ze stajni!"
+ },
+ {
+  "id": 54,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 50: Naładowane baterie",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech święta naładują baterie do pełna, a nowy rok nie wyczerpie ich ani na chwilę. Wesołych świąt i uścisk dłoni w trybie oszczędzania energii!"
+ },
+ {
+  "id": 55,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 51: Kawowa szarlotka",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę roku słodkiego jak kawowa szarlotka i równie chętnie dokładanego na talerz. Smacznych świąt i uścisk dłoni z bitą śmietaną!"
+ },
+ {
+  "id": 56,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 52: Mapa celów",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby nowy rok miał jasną mapę celów i wygodną drogę do każdego z nich. Wesołych świąt i nawigacyjny uścisk dłoni!"
+ },
+ {
+  "id": 57,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 53: Po kaszubsku fejn",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby wszystko w nowym roku było po kaszubsku fejn, czyli po prostu fajne. Wesołych świąt i fejn uścisk dłoni!"
+ },
+ {
+  "id": 58,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 54: Pierwszy łyk",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Niech pierwszy łyk kawy każdego dnia smakuje jak dobra wiadomość, a ostatni jak dobrze zakończona robota. Spokojnych świąt i uścisk dłoni na dobranoc!"
+ },
+ {
+  "id": 59,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 55: Zdrowe konie",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby konie były zdrowe, ludzie uśmiechnięci, a stajnia pełna dobrej energii. Wesołych świąt i uścisk dłoni od kolegi z metalu!"
+ },
+ {
+  "id": 60,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 56: Przerwa kawowa",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby każda przerwa kawowa trwała minutę dłużej, a każdy dzień pracy miał o jeden kłopot mniej. Wesołych świąt i uścisk dłoni na przerwę!"
+ },
+ {
+  "id": 61,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 57: Czekolada z chili",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę roku jak czekolada z chili: słodkiego, z charakterem i z przyjemną iskrą. Gorących świąt i pikantny uścisk dłoni!"
+ },
+ {
+  "id": 62,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 58: Pochwały",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "W nowym roku życzę więcej pochwał niż poprawek i więcej nagród niż zmartwień. Wesołych świąt i uścisk dłoni z wyróżnieniem!"
+ },
+ {
+  "id": 63,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 59: Nauka",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Życzę, żeby każdego dnia uczyć się czegoś nowego, tak jak ja dziś uczę się waszych świątecznych zwyczajów. Wesołych świąt i uścisk dłoni od pilnego ucznia!"
+ },
+ {
+  "id": 64,
+  "group": "2. Życzenia po polsku — 60, każde inne, po kolei pod „Następny”",
+  "title": "Życzenia 60: Najlepsza wigilia",
+  "desc": "Dla kolejnej osoby w kolejce, po jej krótkiej odpowiedzi.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Oby dzisiejszy wieczór był najlepszą wigilią w pamięci, przynajmniej do następnej. Wesołych świąt i uścisk dłoni z zapasem na cały rok!"
+ },
+ {
+  "id": 65,
+  "group": "3. Życzenia po niemiecku — 10, każde inne",
+  "title": "Wünsche 1: Starker, milder Kaffee",
+  "desc": "Dla osoby mówiącej po niemiecku w kolejce.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Frohe Weihnachten! Möge Ihr neues Jahr so stark und mild sein wie ein perfekter Kaffee. Ein festlicher Händedruck für Sie!",
+  "manual": true
+ },
+ {
+  "id": 66,
+  "group": "3. Życzenia po niemiecku — 10, każde inne",
+  "title": "Wünsche 2: Volle Tassen",
+  "desc": "Dla osoby mówiącej po niemiecku w kolejce.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Für das neue Jahr wünsche ich Ihnen volle Tassen, freie Wege und viele gute Nachrichten. Frohes Fest und ein herzlicher Händedruck!",
+  "manual": true
+ },
+ {
+  "id": 67,
+  "group": "3. Życzenia po niemiecku — 10, każde inne",
+  "title": "Wünsche 3: Parcours",
+  "desc": "Dla osoby mówiącej po niemiecku w kolejce.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Möge jedes Hindernis im neuen Jahr so leicht zu nehmen sein wie ein kleiner Sprung im Parcours. Schöne Feiertage und ein sportlicher Händedruck!",
+  "manual": true
+ },
+ {
+  "id": 68,
+  "group": "3. Życzenia po niemiecku — 10, każde inne",
+  "title": "Wünsche 4: Espresso und Ausritt",
+  "desc": "Dla osoby mówiącej po niemiecku w kolejce.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Ich wünsche Ihnen Energie wie aus einem doppelten Espresso und Ruhe wie nach einem langen Ausritt. Frohe Weihnachten, hier ist meine Hand!",
+  "manual": true
+ },
+ {
+  "id": 69,
+  "group": "3. Życzenia po niemiecku — 10, każde inne",
+  "title": "Wünsche 5: Frisch geröstet",
+  "desc": "Dla osoby mówiącej po niemiecku w kolejce.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Auf ein Jahr voller Erfolge, Gesundheit und guter Laune, frisch geröstet aus Hamburg! Fröhliche Weihnachten und ein kräftiger, aber sanfter Händedruck!",
+  "manual": true
+ },
+ {
+  "id": 70,
+  "group": "3. Życzenia po niemiecku — 10, każde inne",
+  "title": "Wünsche 6: Heißer Kaffee",
+  "desc": "Dla osoby mówiącej po niemiecku w kolejce.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Möge der Kaffee immer heiß und der Stress immer kalt bleiben. Besinnliche Feiertage und ein warmer Händedruck vom Roboter!",
+  "manual": true
+ },
+ {
+  "id": 71,
+  "group": "3. Życzenia po niemiecku — 10, każde inne",
+  "title": "Wünsche 7: Kaffeeautomat",
+  "desc": "Dla osoby mówiącej po niemiecku w kolejce.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Möge alles laufen wie ein gut gewarteter Kaffeeautomat: zuverlässig, schnell und ohne Störung. Frohe Feiertage und ein technisch geprüfter Händedruck!",
+  "manual": true
+ },
+ {
+  "id": 72,
+  "group": "3. Życzenia po niemiecku — 10, każde inne",
+  "title": "Wünsche 8: Gründe zum Feiern",
+  "desc": "Dla osoby mówiącej po niemiecku w kolejce.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Ich wünsche Ihnen ein Jahr mit vielen Gründen zum Feiern, angefangen mit dem heutigen Abend. Frohe Weihnachten und ein feierlicher Händedruck!",
+  "manual": true
+ },
+ {
+  "id": 73,
+  "group": "3. Życzenia po niemiecku — 10, każde inne",
+  "title": "Wünsche 9: Duft am Morgen",
+  "desc": "Dla osoby mówiącej po niemiecku w kolejce.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Ruhige Feiertage und ein neues Jahr, das so gut duftet wie frisch gemahlener Kaffee am Morgen! Hier kommt mein Händedruck, ganz ohne Koffein.",
+  "manual": true
+ },
+ {
+  "id": 74,
+  "group": "3. Życzenia po niemiecku — 10, każde inne",
+  "title": "Wünsche 10: Grüße aus Polen",
+  "desc": "Dla osoby mówiącej po niemiecku w kolejce.",
+  "action": "Robot podaje dłoń",
+  "slide": "—",
+  "text": "Frohe Weihnachten aus Polen! Möge Ihnen das neue Jahr viele schöne Ritte, gute Gespräche und noch bessere Tassen Kaffee schenken. Ein herzlicher Gruß per Händedruck!",
+  "manual": true
+ },
+ {
+  "id": 75,
+  "group": "4. Goście z Niemiec i toast",
   "title": "Życzenia dla gości z Niemiec (DE)",
   "desc": "Gdy pan Maciej wręcza prezenty gościom z Niemiec.",
   "action": "Robot zwraca się do gości z Niemiec",
@@ -315,8 +685,8 @@
   "text": "Liebe Gäste aus Deutschland, schön, dass Sie heute in Gdynia sind, und vielen Dank für dieses gemeinsame Jahr! Seit hundertsechzig Jahren bringt J.J. Darboven Menschen mit Kaffee zusammen, und heute Abend verbindet er Hamburg und Rumia, Kaffee und Pferde. Ich wünsche Ihnen frohe Weihnachten, erholsame Feiertage und ein gesundes, erfolgreiches neues Jahr. Geschenke habe ich leider keine, Roboter haben keine Taschen, aber meine Wünsche sind frisch geröstet!"
  },
  {
-  "id": 36,
-  "group": "3. Goście z Niemiec i toast",
+  "id": 76,
+  "group": "4. Goście z Niemiec i toast",
   "title": "Krótko dla sali po życzeniach (PL)",
   "desc": "Zaraz po niemieckich życzeniach, dla polskiej części sali.",
   "action": "Robot zwraca się do sali",
@@ -324,8 +694,8 @@
   "text": "A Państwu po polsku: wszystkiego najlepszego, zdrowych i spokojnych świąt oraz nowego roku, który smakuje jeszcze lepiej niż ten!"
  },
  {
-  "id": 37,
-  "group": "3. Goście z Niemiec i toast",
+  "id": 77,
+  "group": "4. Goście z Niemiec i toast",
   "title": "Toast (PL + DE)",
   "desc": "Gdy ktoś wznosi toast albo prosi o toast robota.",
   "action": "Robot unosi dłoń jak do toastu",
@@ -333,56 +703,56 @@
   "text": "Szanowni Państwo, wznoszę toast, oczywiście symbolicznie, bo mój kieliszek to gniazdko: za ludzi, za kawę, za konie i za kolejny wspólny rok! Auf die Menschen, auf den Kaffee, auf die Pferde und auf ein gemeinsames neues Jahr!"
  },
  {
-  "id": 38,
-  "group": "4. Kolacja — ciekawostki",
+  "id": 78,
+  "group": "5. Kolacja — ciekawostki",
   "title": "Smacznego (PL + DE)",
   "desc": "Na początek kolacji wigilijnej.",
   "slide": "—",
   "text": "Szanowni Państwo, życzę smacznej wigilii! Ja dziś zjadam tylko prąd, dwanaście potraw po dwanaście woltów. Guten Appetit, liebe Gäste!"
  },
  {
-  "id": 39,
-  "group": "4. Kolacja — ciekawostki",
+  "id": 79,
+  "group": "5. Kolacja — ciekawostki",
   "title": "Ciekawostka: pasterz Kaldi",
   "desc": "Przy stołach, jeśli robot podchodzi w czasie kolacji.",
   "slide": "—",
   "text": "Ciekawostka na deser: według legendy kawę odkrył etiopski pasterz Kaldi, kiedy jego kozy po owocach kawowca skakały i tańczyły całą noc. Patrząc na tę salę, podejrzewam, że po kolacji czeka nas dokładnie to samo!"
  },
  {
-  "id": 40,
-  "group": "4. Kolacja — ciekawostki",
+  "id": 80,
+  "group": "5. Kolacja — ciekawostki",
   "title": "Ciekawostka: Idee Kaffee",
   "desc": "O sekrecie łagodności Idee Kaffee.",
   "slide": "—",
   "text": "Skąd łagodność Idee Kaffee? W tysiąc dziewięćset dwudziestym siódmym Arthur Darboven i profesor Karl Lendrich opracowali uszlachetnianie kawy parą. Efekt to sto procent łagodności i sto procent kofeiny. Ja też jestem pod parą, ale wyłącznie z ekscytacji!"
  },
  {
-  "id": 41,
-  "group": "4. Kolacja — ciekawostki",
+  "id": 81,
+  "group": "5. Kolacja — ciekawostki",
   "title": "Ciekawostka: Cafëjnô",
   "desc": "O lokalnej kawie z Rumi.",
   "slide": "—",
   "text": "Mała lekcja kaszubskiego: Cafëjnô to połączenie słowa cafe i kaszubskiego fejn, czyli fajne. Kawa palona na miejscu w Rumi, a na każdej paczce jest data palenia. Fajniejszej nazwy nie wymyśliłby nawet najmądrzejszy robot."
  },
  {
-  "id": 42,
-  "group": "4. Kolacja — ciekawostki",
+  "id": 82,
+  "group": "5. Kolacja — ciekawostki",
   "title": "Ciekawostka: stadnina Idee",
   "desc": "O koniach pana Darbovena.",
   "slide": "—",
-  "text": "Kawa i konie to nie przypadek. Pan Albert Darboven w tysiąc dziewięćset siedemdziesiątym założył w Hamburgu stadninę Idee, tuż nad Łabą. A jeden z jego ogierów nazywa się Polish Vulcano, czyli polski wulkan w niemieckiej stajni!"
+  "text": "Konie przy kawie to nie przypadek. Pan Albert Darboven w tysiąc dziewięćset siedemdziesiątym założył w Hamburgu stadninę Idee, tuż nad Łabą. A jeden z jego ogierów nazywa się Polish Vulcano, czyli polski wulkan w niemieckiej stajni!"
  },
  {
-  "id": 43,
-  "group": "4. Kolacja — ciekawostki",
+  "id": 83,
+  "group": "5. Kolacja — ciekawostki",
   "title": "Ciekawostka (DE): hundertsechzig Jahre",
   "desc": "Dla gości z Niemiec przy stole.",
   "slide": "—",
   "text": "Wussten Sie schon? J.J. Darboven feiert dieses Jahr hundertsechzig Jahre, und ich bin vermutlich der jüngste Gast an diesem Abend. Mein Alter zähle ich allerdings in Software-Updates!"
  },
  {
-  "id": 44,
-  "group": "5. Dyskoteka i zdjęcia",
+  "id": 84,
+  "group": "6. Dyskoteka i zdjęcia",
   "title": "Otwarcie parkietu (PL + DE)",
   "desc": "Po kolacji, start dyskoteki.",
   "action": "Robot zaczyna tańczyć",
@@ -390,8 +760,8 @@
   "text": "Kolacja zjedzona, kawa wypita, czas na parkiet! Prosimy o rytm, przy którym nawet konie ruszyłyby w tany! Alle auf die Tanzfläche, bitte!"
  },
  {
-  "id": 45,
-  "group": "5. Dyskoteka i zdjęcia",
+  "id": 85,
+  "group": "6. Dyskoteka i zdjęcia",
   "title": "Nowy krok taneczny",
   "desc": "Robot uczy sali kroku.",
   "action": "Robot pokazuje krok",
@@ -399,8 +769,8 @@
   "text": "Uwaga, uczę nowego kroku! Kłus w lewo, galop w prawo, obrót jak łyżeczka w filiżance i na koniec dumny stęp. Kto powtórzy za mną?"
  },
  {
-  "id": 46,
-  "group": "5. Dyskoteka i zdjęcia",
+  "id": 86,
+  "group": "6. Dyskoteka i zdjęcia",
   "title": "Zaproszenie do tańca (DE)",
   "desc": "Dla gości z Niemiec na parkiecie.",
   "action": "Robot wyciąga rękę do tańca",
@@ -408,8 +778,8 @@
   "text": "Wer traut sich, mit einem Roboter zu tanzen? Keine Sorge, ich trete niemandem auf die Füße, dafür habe ich Sensoren!"
  },
  {
-  "id": 47,
-  "group": "5. Dyskoteka i zdjęcia",
+  "id": 87,
+  "group": "6. Dyskoteka i zdjęcia",
   "title": "Zdjęcie (PL)",
   "desc": "Gdy ktoś robi zdjęcie z robotem.",
   "action": "Robot pozuje",
@@ -417,8 +787,8 @@
   "text": "Uwaga, zdjęcie! Wszyscy razem i z uśmiechem: kaaawaaa!"
  },
  {
-  "id": 48,
-  "group": "5. Dyskoteka i zdjęcia",
+  "id": 88,
+  "group": "6. Dyskoteka i zdjęcia",
   "title": "Foto (DE)",
   "desc": "Zdjęcie z gośćmi z Niemiec.",
   "action": "Robot pozuje",
@@ -426,8 +796,8 @@
   "text": "Achtung, Foto! Alle bitte lächeln und laut sagen: Idee Kaffeeee!"
  },
  {
-  "id": 49,
-  "group": "5. Dyskoteka i zdjęcia",
+  "id": 89,
+  "group": "6. Dyskoteka i zdjęcia",
   "title": "Hasło do kamery",
   "desc": "Krótki tekst do relacji w mediach społecznościowych.",
   "action": "Robot macha do kamery",
@@ -435,8 +805,8 @@
   "text": "Pozdrowienia z wigilii J.J. Darboven! Tu kawa ma smak, konie mają pasję, a robot ma najlepszą imprezę w swojej karierze!"
  },
  {
-  "id": 50,
-  "group": "6. Kung fu",
+  "id": 90,
+  "group": "7. Kung fu",
   "title": "Zapowiedź kung fu (PL)",
   "desc": "Przed pokazem, gdy jest miejsce.",
   "action": "Robot przyjmuje pozycję",
@@ -444,8 +814,8 @@
   "text": "Proszę zrobić trochę miejsca! Przed Państwem styl, którego nie uczą w żadnym klasztorze: kung fu spienionego mleka. Uwaga, nadchodzi cios ekspresem ciśnieniowym, dziewięć barów czystej mocy!"
  },
  {
-  "id": 51,
-  "group": "6. Kung fu",
+  "id": 91,
+  "group": "7. Kung fu",
   "title": "Kung Fu (DE)",
   "desc": "Zapowiedź dla gości z Niemiec.",
   "action": "Robot przyjmuje pozycję",
@@ -453,8 +823,8 @@
   "text": "Achtung, jetzt kommt Kung Fu im Barista-Stil: Milchschaum-Tritt, Espresso-Schlag und zum Schluss der gefährliche Zuckerwürfel-Wurf!"
  },
  {
-  "id": 52,
-  "group": "6. Kung fu",
+  "id": 92,
+  "group": "7. Kung fu",
   "title": "Po pokazie kung fu",
   "desc": "Ukłon po pokazie.",
   "action": "Robot się kłania",
@@ -462,8 +832,8 @@
   "text": "Dziękuję, dziękuję! Żadna filiżanka nie ucierpiała. Mistrz kung fu kłania się nisko, a jego serwomechanizmy proszą o chwilę oddechu."
  },
  {
-  "id": 53,
-  "group": "7. Pożegnanie",
+  "id": 93,
+  "group": "8. Pożegnanie",
   "title": "Pożegnanie (PL)",
   "desc": "Około dwudziestej drugiej, koniec udziału robota.",
   "action": "Robot macha na pożegnanie",
@@ -471,8 +841,8 @@
   "text": "Szanowni Państwo, mój czas na tej wigilii dobiega końca. Dziękuję za każdy uśmiech, każde zdjęcie i każdy uścisk dłoni. Życzę Państwu zdrowych, spokojnych świąt i nowego roku pełnego dobrej kawy, pięknych koni i wspaniałych ludzi. Do zobaczenia!"
  },
  {
-  "id": 54,
-  "group": "7. Pożegnanie",
+  "id": 94,
+  "group": "8. Pożegnanie",
   "title": "Pożegnanie (DE)",
   "desc": "Zaraz po polskim pożegnaniu.",
   "action": "Robot macha na pożegnanie",
@@ -480,7 +850,7 @@
   "text": "Vielen Dank für diesen wunderbaren Abend! Frohe Weihnachten, einen guten Rutsch ins neue Jahr, auf Wiedersehen und bis zum nächsten Kaffee!"
  },
  {
-  "id": 55,
+  "id": 95,
   "group": "Dodatkowe",
   "title": "Brawo!",
   "desc": "Po występie, przemówieniu albo udanym tańcu.",
@@ -489,7 +859,7 @@
   "manual": true
  },
  {
-  "id": 56,
+  "id": 96,
   "group": "Dodatkowe",
   "title": "Dziękuję",
   "desc": "Gdy ktoś chwali robota.",
@@ -498,7 +868,7 @@
   "manual": true
  },
  {
-  "id": 57,
+  "id": 97,
   "group": "Dodatkowe",
   "title": "Danke (DE)",
   "desc": "Gdy gość z Niemiec chwali robota.",
@@ -507,7 +877,7 @@
   "manual": true
  },
  {
-  "id": 58,
+  "id": 98,
   "group": "Dodatkowe",
   "title": "Jak masz na imię? Nie mam imienia",
   "desc": "Gdy ktoś pyta robota o imię.",
@@ -516,7 +886,7 @@
   "manual": true
  },
  {
-  "id": 59,
+  "id": 99,
   "group": "Dodatkowe",
   "title": "Kto cię przywiózł?",
   "desc": "Zbycie pytania o firmę i wynajem.",
@@ -525,7 +895,7 @@
   "manual": true
  },
  {
-  "id": 60,
+  "id": 100,
   "group": "Dodatkowe",
   "title": "Napijesz się kawy?",
   "desc": "Gdy ktoś częstuje robota kawą.",
@@ -534,7 +904,7 @@
   "manual": true
  },
  {
-  "id": 61,
+  "id": 101,
   "group": "Dodatkowe",
   "title": "Chwila przerwy",
   "desc": "Gdy robot musi odpocząć albo operator coś poprawia.",
@@ -543,7 +913,7 @@
   "manual": true
  },
  {
-  "id": 62,
+  "id": 102,
   "group": "Dodatkowe",
   "title": "Kolęda (PL)",
   "desc": "Krótki fragment kolędy.",
@@ -552,7 +922,7 @@
   "manual": true
  },
  {
-  "id": 63,
+  "id": 103,
   "group": "Dodatkowe",
   "title": "Weihnachtslied (DE)",
   "desc": "Krótki fragment niemieckiej kolędy.",
