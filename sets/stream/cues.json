@@ -231,5 +231,155 @@
     "slide": "—",
     "text": "Evet, evet, evet! Bayıldım!",
     "manual": true
+  },
+  {
+    "id": 25,
+    "group": "4. Pstryczek w elfa (klikane ręcznie)",
+    "title": "Pstryczek w elfa — uciekł autem (TR)",
+    "desc": "PL: Przede mną był tu inny elf. Wsiadł do auta i uciekł, bo na tej scenie jest miejsce tylko dla jednego elfa, czyli dla mnie!",
+    "action": "—",
+    "slide": "—",
+    "text": "Benden önce burada başka bir elf vardı. Arabaya binip kaçtı, çünkü bu sahnede tek bir elf olur, o da benim!",
+    "manual": true
+  },
+  {
+    "id": 26,
+    "group": "4. Pstryczek w elfa (klikane ręcznie)",
+    "title": "Pstryczek w elfa — topił lód (TR)",
+    "desc": "PL: Tamten elf przez godzinę próbował stopić lód. Ja przyszedłem i w pięć sekund stopiłem serca!",
+    "action": "—",
+    "slide": "—",
+    "text": "O elf bir saat boyunca buz eritmeye çalıştı. Ben geldim, beş saniyede kalpleri erittim!",
+    "manual": true
+  },
+  {
+    "id": 27,
+    "group": "4. Pstryczek w elfa (klikane ręcznie)",
+    "title": "Pstryczek w elfa — uciekł autem (EN)",
+    "desc": "PL: Przede mną był tu inny elf. Wskoczył do auta i uciekł, bo na tej scenie jest tylko jeden prawdziwy elf, czyli ja!",
+    "action": "—",
+    "slide": "—",
+    "text": "There was another elf here before me. He jumped in a car and ran away, because there is only one real elf on this stage, and that's me!",
+    "manual": true
+  },
+  {
+    "id": 28,
+    "group": "5. Uniwersalne po turecku",
+    "title": "Jesteście wspaniali",
+    "desc": "PL: Jesteście wspaniali! Od tej energii ładuje mi się bateria!",
+    "action": "—",
+    "slide": "—",
+    "text": "Harikasınız! Bu enerjiyle pilim bile şarj oluyor!",
+    "manual": true
+  },
+  {
+    "id": 29,
+    "group": "5. Uniwersalne po turecku",
+    "title": "Wow, co to było",
+    "desc": "PL: O rany! Co to było? Spaliły mi się obwody!",
+    "action": "—",
+    "slide": "—",
+    "text": "Vay canına! Bu neydi böyle? Devrelerim yandı!",
+    "manual": true
+  },
+  {
+    "id": 30,
+    "group": "5. Uniwersalne po turecku",
+    "title": "Poproszę o brawa",
+    "desc": "PL: Poproszę o brawa! Głośniej, głośniej!",
+    "action": "—",
+    "slide": "—",
+    "text": "Hadi bir alkış alalım! Daha yüksek, daha yüksek!",
+    "manual": true
+  },
+  {
+    "id": 31,
+    "group": "5. Uniwersalne po turecku",
+    "title": "Jestem gotowy, co dalej",
+    "desc": "PL: Jestem gotowy! Co dalej?",
+    "action": "—",
+    "slide": "—",
+    "text": "Ben hazırım! Sırada ne var?",
+    "manual": true
+  },
+  {
+    "id": 32,
+    "group": "5. Uniwersalne po turecku",
+    "title": "Nie, nie, nie (żartobliwie)",
+    "desc": "PL: Nie, nie, nie! Tak nie może być!",
+    "action": "—",
+    "slide": "—",
+    "text": "Hayır, hayır, hayır! Olmaz öyle şey!",
+    "manual": true
+  },
+  {
+    "id": 33,
+    "group": "5. Uniwersalne po turecku",
+    "title": "Chwila, muszę to zobaczyć jeszcze raz",
+    "desc": "PL: Chwila, chwila! Muszę to zobaczyć jeszcze raz!",
+    "action": "—",
+    "slide": "—",
+    "text": "Bir dakika, bir dakika! Bunu bir daha görmem lazım!",
+    "manual": true
+  },
+  {
+    "id": 34,
+    "group": "6. Uniwersalne po angielsku",
+    "title": "Powitanie (EN)",
+    "desc": "PL: Cześć wszystkim! Jestem Elfi, najbardziej zaawansowany elf Mikołaja. Zaczynamy imprezę!",
+    "action": "—",
+    "slide": "—",
+    "text": "Hello everyone! I'm Elfi, Santa's most high-tech elf. Let's get this party started!",
+    "manual": true
+  },
+  {
+    "id": 35,
+    "group": "6. Uniwersalne po angielsku",
+    "title": "Wow, niesamowite (EN)",
+    "desc": "PL: Wow! To było niesamowite! Palą mi się obwody!",
+    "action": "—",
+    "slide": "—",
+    "text": "Wow! That was amazing! My circuits are on fire!",
+    "manual": true
+  },
+  {
+    "id": 36,
+    "group": "6. Uniwersalne po angielsku",
+    "title": "Zróbcie hałas (EN)",
+    "desc": "PL: Dawajcie, zróbcie hałas! Głośniej, głośniej!",
+    "action": "—",
+    "slide": "—",
+    "text": "Come on, make some noise! Louder, louder!",
+    "manual": true
+  },
+  {
+    "id": 37,
+    "group": "6. Uniwersalne po angielsku",
+    "title": "Tak, tak, tak (EN)",
+    "desc": "PL: Tak, tak, tak! Uwielbiam to!",
+    "action": "—",
+    "slide": "—",
+    "text": "Yes, yes, yes! I love it!",
+    "manual": true
+  },
+  {
+    "id": 38,
+    "group": "6. Uniwersalne po angielsku",
+    "title": "Życzenia noworoczne (EN)",
+    "desc": "PL: Szczęśliwego Nowego Roku! Życzę wam dużo śmiechu, zdrowia i szczęścia!",
+    "action": "—",
+    "slide": "—",
+    "text": "Happy New Year, everyone! I wish you lots of laughter, health and happiness!",
+    "manual": true
+  },
+  {
+    "id": 39,
+    "group": "6. Uniwersalne po angielsku",
+    "title": "Dziękuję (EN)",
+    "desc": "PL: Dziękuję, dziękuję! Jesteście najlepsi!",
+    "action": "—",
+    "slide": "—",
+    "text": "Thank you, thank you! You are the best!",
+    "manual": true
   }
 ]
