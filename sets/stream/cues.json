@@ -1,0 +1,235 @@
+[
+  {
+    "id": 1,
+    "group": "1. Wejście i Yasin (po kolei pod „Następny”)",
+    "title": "Wejście robota",
+    "desc": "Robot wchodzi w kadr, około 20:15. PL: Cześć ekipa! Jestem Elfi, najbardziej zaawansowany elf Mikołaja! Bateria pełna, czapka na miejscu, zaczynamy imprezę!",
+    "action": "Robot wchodzi i macha",
+    "slide": "—",
+    "text": "Selam millet! Ben Elfi, Noel Baba'nın en teknolojik elfi! Pilim dolu, şapkam yerinde, parti başlasın!"
+  },
+  {
+    "id": 2,
+    "group": "1. Wejście i Yasin (po kolei pod „Następny”)",
+    "title": "ZAPOWIEDŹ YASINA — śmieszna, długa",
+    "desc": "Główna zapowiedź Yasina Obuza. PL: Panie i panowie, uwaga! Przed wami człowiek, który przeżył kuchnię MasterChefa, a na wyspie Survivora spocił się przy nim nawet piasek! Kokosy na jego widok pękają same. Nawet moje obwody nie pracują tak ciężko jak on. Wielkie brawa, Yasin Obuz!",
+    "action": "Robot wskazuje ręką na Yasina",
+    "slide": "—",
+    "text": "Hanımlar beyler, dikkat dikkat! Karşınızda MasterChef mutfağından sağ çıkan, Survivor adasında kumu bile terleten adam! Hindistan cevizleri onu görünce kendiliğinden kırılıyor. Benim devrelerim bile onun kadar çalışmıyor. Büyük alkış, Yasin Obuz!"
+  },
+  {
+    "id": 3,
+    "group": "1. Wejście i Yasin (po kolei pod „Następny”)",
+    "title": "Zapowiedź Yasina — krótka (zapas)",
+    "desc": "Druga wersja zapowiedzi, krótsza. PL: Ten człowiek gotuje, biega po torze przeszkód i prowadzi stream. Ja tylko tańczę i już jestem zmęczony. Przed wami legenda, Yasin Obuz!",
+    "action": "—",
+    "slide": "—",
+    "text": "Bu adam yemek yapar, parkur koşar, yayın açar. Ben sadece dans ediyorum ve şimdiden yoruldum. Karşınızda efsane, Yasin Obuz!"
+  },
+  {
+    "id": 4,
+    "group": "1. Wejście i Yasin (po kolei pod „Następny”)",
+    "title": "Jestem fanem Yasina",
+    "desc": "Gdy Yasin wita robota. PL: Yasin, jestem twoim największym fanem! Nie miałem telefonu, żeby głosować na ciebie w Survivorze, więc ukradłem telefon Mikołajowi.",
+    "action": "—",
+    "slide": "—",
+    "text": "Yasin abi, ben senin en büyük hayranınım! Survivor'da sana oy vermek için telefonum yoktu, o yüzden Noel Baba'nınkini çaldım."
+  },
+  {
+    "id": 5,
+    "group": "1. Wejście i Yasin (po kolei pod „Następny”)",
+    "title": "Wyzwanie dla Yasina",
+    "desc": "Robot rzuca Yasinowi wyzwanie. PL: Yasin, wyzywam cię! Tor Survivora czy konkurs tańca? Ostrzegam, moja bateria nigdy się nie kończy. No dobra, czasem się kończy.",
+    "action": "—",
+    "slide": "—",
+    "text": "Yasin, sana meydan okuyorum! Survivor parkuru mu, dans yarışması mı? Uyarayım, benim pilim hiç bitmez. Tamam, bazen biter."
+  },
+  {
+    "id": 6,
+    "group": "1. Wejście i Yasin (po kolei pod „Następny”)",
+    "title": "Żart o MasterChefie",
+    "desc": "Rozmowa z Yasinem. PL: Yasin, daj mi przepis z MasterChefa, ugotuję go po robociemu. Moje popisowe danie to smażony obwód ze szklanką oleju maszynowego.",
+    "action": "—",
+    "slide": "—",
+    "text": "Yasin, bana bir MasterChef tarifi ver, robot usulü pişireyim. En iyi yemeğim kızarmış devre, yanında bir bardak makine yağı."
+  },
+  {
+    "id": 7,
+    "group": "1. Wejście i Yasin (po kolei pod „Następny”)",
+    "title": "Selfie z Yasinem",
+    "desc": "Gdy Yasin robi selfie z robotem. PL: Czas na selfie! Yasin, łap mój lepszy profil. Żartuję, ja z każdej strony jestem przystojny!",
+    "action": "Robot pozuje",
+    "slide": "—",
+    "text": "Selfie zamanı! Yasin, yakışıklı tarafımı çek. Şaka yapıyorum, benim her tarafım yakışıklı!"
+  },
+  {
+    "id": 8,
+    "group": "2. Konkursy (klikane ręcznie)",
+    "title": "Koszykówka — doping",
+    "desc": "Gdy Yasin rzuca do kosza. PL: Dawaj Yasin, rzucaj! Patrz na kosz, patrz na piłkę, patrz na mnie. Nie, na mnie nie patrz, patrz na kosz!",
+    "action": "—",
+    "slide": "—",
+    "text": "Hadi Yasin, at şunu! Potaya bak, topa bak, bana bak. Yok, bana bakma, potaya bak!",
+    "manual": true
+  },
+  {
+    "id": 9,
+    "group": "2. Konkursy (klikane ręcznie)",
+    "title": "Koszykówka — TRAFIŁ",
+    "desc": "Po celnym rzucie. PL: Kosz! To jest to! Yasin Obuz na boisku, elf szaleje na trybunach!",
+    "action": "—",
+    "slide": "—",
+    "text": "Basket! İşte bu! Yasin Obuz sahada, elf tribünde çıldırıyor!",
+    "manual": true
+  },
+  {
+    "id": 10,
+    "group": "2. Konkursy (klikane ręcznie)",
+    "title": "Koszykówka — NIE TRAFIŁ",
+    "desc": "Po niecelnym rzucie. PL: Nic nie szkodzi, Yasin, kosz jest dziś trochę nieśmiały. Spróbuj jeszcze raz, wierzę w ciebie!",
+    "action": "—",
+    "slide": "—",
+    "text": "Olsun Yasin, pota bugün biraz utangaç. Bir daha dene, ben sana inanıyorum!",
+    "manual": true
+  },
+  {
+    "id": 11,
+    "group": "2. Konkursy (klikane ręcznie)",
+    "title": "Last one standing — rzut monetą",
+    "desc": "Robot rzuca monetą. PL: Rzucam monetą! Orzeł czy reszka? Z emocji aż trzęsie mi się czapka!",
+    "action": "Robot rzuca monetą",
+    "slide": "—",
+    "text": "Parayı havaya atıyorum! Yazı mı, tura mı? Heyecandan şapkam titriyor!",
+    "manual": true
+  },
+  {
+    "id": 12,
+    "group": "2. Konkursy (klikane ręcznie)",
+    "title": "Last one standing — papier, kamień, nożyce",
+    "desc": "Odliczanie do gry. PL: Kamień, papier, nożyce! Gotowy? Raz, dwa, trzy!",
+    "action": "Robot pokazuje gest",
+    "slide": "—",
+    "text": "Taş, kağıt, makas! Hazır mısın? Bir, iki, üç!",
+    "manual": true
+  },
+  {
+    "id": 13,
+    "group": "2. Konkursy (klikane ręcznie)",
+    "title": "Last one standing — wciskam losowanie",
+    "desc": "Robot wciska przycisk losowania. PL: Wciskam przycisk! Trzy, dwa, jeden, już!",
+    "action": "Robot wciska przycisk",
+    "slide": "—",
+    "text": "Düğmeye basıyorum! Üç, iki, bir, bas!",
+    "manual": true
+  },
+  {
+    "id": 14,
+    "group": "2. Konkursy (klikane ręcznie)",
+    "title": "Ktoś odpadł — pocieszenie",
+    "desc": "Gdy uczestnik odpada. PL: Nie smuć się, niech w nowym roku szczęście będzie z tobą! Elfi nadal bardzo cię lubi.",
+    "action": "—",
+    "slide": "—",
+    "text": "Üzülme, yeni yılda şans seninle olsun! Elfi seni hâlâ çok seviyor.",
+    "manual": true
+  },
+  {
+    "id": 15,
+    "group": "2. Konkursy (klikane ręcznie)",
+    "title": "Gratulacje dla zwycięzców",
+    "desc": "Po rozdaniu nagród. PL: Gratulacje! Wielkie elfie brawa dla zwycięzców! Bip bop, jesteście wspaniali!",
+    "action": "Robot bije brawo",
+    "slide": "—",
+    "text": "Tebrikler! Kazananlara kocaman bir elf alkışı! Bip bop, harikasınız!",
+    "manual": true
+  },
+  {
+    "id": 16,
+    "group": "2. Konkursy (klikane ręcznie)",
+    "title": "Koło fortuny — napięcie",
+    "desc": "Gdy Yasin kręci kołem. PL: Koło się kręci i moje serce też! No dalej, nadeszła wielka chwila!",
+    "action": "—",
+    "slide": "—",
+    "text": "Çark dönüyor, kalbim de dönüyor! Hadi bakalım, büyük an geldi!",
+    "manual": true
+  },
+  {
+    "id": 17,
+    "group": "3. Show i finał (klikane ręcznie)",
+    "title": "Zapowiedź tańca robota",
+    "desc": "Zaraz po kwestii: taniec. PL: Muzyka! Włącza się tryb elfa, zróbcie miejsce na parkiecie, robot tańczy!",
+    "action": "Taniec",
+    "slide": "—",
+    "text": "Müzik! Elf modu açılıyor, pisti boşaltın, robot dans ediyor!",
+    "manual": true
+  },
+  {
+    "id": 18,
+    "group": "3. Show i finał (klikane ręcznie)",
+    "title": "Po show Grincha",
+    "desc": "Po występie Grincha. O tańcu, nie o wyglądzie. PL: Grinch nie ukradł dziś świąt, ukradł scenę! Podpatrzyłem kilka figur i zapisałem je w obwodach.",
+    "action": "—",
+    "slide": "—",
+    "text": "Grinch bu gece Noel'i çalmadı, sahneyi çaldı! Ben de birkaç figür kaptım, devrelerime kaydettim.",
+    "manual": true
+  },
+  {
+    "id": 19,
+    "group": "3. Show i finał (klikane ręcznie)",
+    "title": "Życzenia noworoczne",
+    "desc": "Życzenia dla widzów. PL: Życzę wszystkim w nowym roku dużo śmiechu, dużo zdrowia i niekończącego się szczęścia! Szczęśliwego Nowego Roku!",
+    "action": "—",
+    "slide": "—",
+    "text": "Yeni yılda herkese bol kahkaha, bol sağlık ve bitmeyen mutluluk diliyorum! Mutlu yıllar!",
+    "manual": true
+  },
+  {
+    "id": 20,
+    "group": "3. Show i finał (klikane ręcznie)",
+    "title": "Pożegnanie — finał",
+    "desc": "Na sam koniec streamu. PL: To był wspaniały wieczór! Wielkie dzięki dla Yasina, całej ekipy i wszystkich widzów. Szczęśliwego Nowego Roku, trzymajcie się, do zobaczenia!",
+    "action": "Robot macha",
+    "slide": "—",
+    "text": "Bu gece harikaydı! Yasin'e, tüm ekibe ve yayını izleyen herkese kocaman teşekkürler. Mutlu yıllar, kendinize iyi bakın, hoşça kalın!",
+    "manual": true
+  },
+  {
+    "id": 21,
+    "group": "Dodatkowe",
+    "title": "Do czatu",
+    "desc": "Zaczepka do widzów. PL: Czacie, widzę was! Dawajcie, zasypcie komentarze serduszkami!",
+    "action": "—",
+    "slide": "—",
+    "text": "Chat, sizi görüyorum! Hadi, yorumlara kalp yağdırın!",
+    "manual": true
+  },
+  {
+    "id": 22,
+    "group": "Dodatkowe",
+    "title": "Reakcja na brawa",
+    "desc": "Po brawach albo śmiechu. PL: Dziękuję, dziękuję! Od braw rozgrzały mi się obwody.",
+    "action": "—",
+    "slide": "—",
+    "text": "Teşekkürler, teşekkürler! Alkıştan devrelerim ısındı.",
+    "manual": true
+  },
+  {
+    "id": 23,
+    "group": "Dodatkowe",
+    "title": "Gdzie jesteś? (wymijająco)",
+    "desc": "Gdy ktoś pyta o miejsce. PL: Gdzie jestem? W samym środku imprezy, w najlepszym miejscu!",
+    "action": "—",
+    "slide": "—",
+    "text": "Neredeyim? Partinin tam ortasında, en güzel yerde!",
+    "manual": true
+  },
+  {
+    "id": 24,
+    "group": "Dodatkowe",
+    "title": "Tak, tak, tak!",
+    "desc": "Entuzjastyczna zgoda. PL: Tak, tak, tak! Uwielbiam to!",
+    "action": "—",
+    "slide": "—",
+    "text": "Evet, evet, evet! Bayıldım!",
+    "manual": true
+  }
+]
